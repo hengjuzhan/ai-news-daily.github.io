@@ -1,9 +1,452 @@
 {
-  "crawledAt": "2026-12-06T01:35:53.859Z",
+  "crawledAt": "2026-12-06T13:10:36.773Z",
   "totalSources": 70,
-  "totalArticles": 875,
+  "totalArticles": 882,
   "aiFilterUsed": true,
   "articles": [
+    {
+      "title": "A Practitioner's Guide to 6 Enterprise AI Architecture Patterns",
+      "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-enterprise-ai-architecture-patterns/",
+      "source": "Towards Data Science",
+      "source_domain": "towardsdatascience.com",
+      "source_category": "tutorial",
+      "source_priority": "high",
+      "pubDate": "2026-12-06T13:00:00.000Z",
+      "metaDescription": "Built for platform teams moving past POCs: how LiteLLM failover, MCP tool catalogs, and OPA Rego rules keep agents portable and auditable.\nThe post A Practitioner's Guide to 6 Enterprise AI Architectu",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.2742052800274118,
+      "crawledAt": "2026-12-06T13:09:25.393Z",
+      "id": "5eyqmd",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8942943215370178,
+          "index": 12,
+          "word": "Enterprise",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9885419607162476,
+          "index": 13,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " A Practitioner's Guide to 6 Enterprise AI Architectu. Built for platform teams moving past POCs.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:10:50.119Z"
+    },
+    {
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-06T12:15:42.000Z",
+      "metaDescription": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.3013199988274165,
+      "crawledAt": "2026-12-06T13:09:17.344Z",
+      "id": "vxji9e",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9946828484535217,
+          "index": 1,
+          "word": "Steam",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9936208724975586,
+          "index": 5,
+          "word": "Next",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9969319701194763,
+          "index": 6,
+          "word": "Fest",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " developers “on the cusp of insolvency\" waiting four more months isn't an option for developers ‘on thecusp of bankruptcy\"",
+      "language": "en",
+      "processed_at": "2026-12-06T13:11:00.199Z"
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired AI",
+      "source_domain": "wired.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-06T12:00:00.000Z",
+      "metaDescription": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners.",
+      "category": "infrastructure",
+      "difficulty": 6,
+      "confidence": 0.6652411687484923,
+      "crawledAt": "2026-12-06T13:09:21.911Z",
+      "id": "3j3mu7",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8105828762054443,
+          "index": 7,
+          "word": "Haven",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.9782471656799316,
+          "index": 9,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9750882983207703,
+          "index": 10,
+          "word": "Music",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9755860567092896,
+          "index": 11,
+          "word": "S",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9366846084594727,
+          "index": 12,
+          "word": "##lop",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Tidal is about to scrub 29 million AI-generated songs from its platform. It's part of an effort to appease artists and listeners.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:11:09.291Z"
+    },
+    {
+      "title": "Quiz: Python Histogram Plotting: NumPy, Matplotlib, pandas & Seaborn",
+      "url": "https://realpython.com/quizzes/python-histograms/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-06T12:00:00.000Z",
+      "metaDescription": "In this quiz, you’ll test your understanding of\nPython Histogram Plotting: NumPy, Matplotlib, pandas & Seaborn.\nBy working through this quiz, you’ll revisit how to build frequency tables in pure Pytho",
+      "category": "ai-agents",
+      "difficulty": 6,
+      "confidence": 0.5780821180363682,
+      "crawledAt": "2026-12-06T13:10:33.451Z",
+      "id": "hooch2",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8811696171760559,
+          "index": 4,
+          "word": "Python",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9790220260620117,
+          "index": 5,
+          "word": "His",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-PER",
+          "score": 0.9592158198356628,
+          "index": 17,
+          "word": "Mat",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9414382576942444,
+          "index": 19,
+          "word": "##lot",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8217965960502625,
+          "index": 27,
+          "word": "##born",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " In this quiz, you'll test your understanding of Python Histogram Plotting: NumPy, Matplotlib, pandas & Seaborn.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:11:19.414Z"
+    },
+    {
+      "title": "AI Agents Are Taking Over Coding: What Developers Need to Know in 2027",
+      "url": "https://python.plainenglish.io/ai-agents-are-taking-over-coding-what-developers-need-to-know-in-2027-d4a8e02c3e91?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-06T11:22:52.000Z",
+      "metaDescription": "",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9880452839440932,
+      "crawledAt": "2026-12-06T13:09:57.613Z",
+      "id": "hs0aoh",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:11:19.715Z"
+    },
+    {
+      "title": "SmartX: One X-ray Foundation Model for Ten Body Regions",
+      "url": "https://python.plainenglish.io/smartx-one-x-ray-foundation-model-for-ten-body-regions-c38d900c3e9f?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-06T11:21:04.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.2678812902342782,
+      "crawledAt": "2026-12-06T13:09:57.682Z",
+      "id": "hdf7i9",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:11:19.857Z"
+    },
+    {
+      "title": "10 GitHub Projects That Are Quietly Changing Software Development",
+      "url": "https://python.plainenglish.io/10-github-projects-that-are-quietly-changing-software-development-c9a1605908b3?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-06T11:19:52.000Z",
+      "metaDescription": "There are thousands of interesting projects on GitHub, but most of the attention usually goes to the same popular repositories.\nContinue reading on Python in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.2510606307585853,
+      "crawledAt": "2026-12-06T13:09:57.960Z",
+      "id": "rke77d",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.9479333758354187,
+          "index": 4,
+          "word": "##H",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "There are thousands of interesting projects on GitHub, but most of the attention usually goes to the same popular repositories. There are thousands.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:11:43.869Z"
+    },
+    {
+      "title": "I Found an AI Project That Can Rebuild Almost Any Website",
+      "url": "https://python.plainenglish.io/i-found-an-ai-project-that-can-rebuild-almost-any-website-344a3aba3d60?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-06T11:16:28.000Z",
+      "metaDescription": "Not a Medium member ? Keep reading for free by clicking here.\nContinue reading on Python in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.2783083292535603,
+      "crawledAt": "2026-12-06T13:09:58.211Z",
+      "id": "br2g5a",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.9013710618019104,
+          "index": 5,
+          "word": "Project",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Not a Medium member? Keep reading on Python in Plain English. Keep reading for free by clicking here. Not a Medium Member? Keep a free read on Python.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:12:06.028Z"
+    },
+    {
+      "title": "The Best Local LLM for a 36GB Mac Right Now",
+      "url": "https://pub.towardsai.net/the-best-local-llm-for-a-36gb-mac-right-now-and-why-the-big-new-models-wont-fit-68940581e78a?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-06T10:48:17.000Z",
+      "metaDescription": "The open-weight releases making headlines this autumn are measured in terabytes. The machine on my desk is measured in gigabytes, and the…\nContinue reading on Towards AI »",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.3007810256962452,
+      "crawledAt": "2026-12-06T13:09:51.093Z",
+      "id": "3t1zb2",
+      "entities": [],
+      "summary": " The open-weight releases making headlines this autumn are measured in terabytes. The machine on my desk is measured in gigabytes.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:12:26.354Z"
+    },
+    {
+      "title": "How to Make Your Python API and Llm Calls Survive Failure",
+      "url": "https://pub.towardsai.net/how-to-make-your-python-api-and-llm-calls-survive-failure-b1706c3b88a7?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-06T10:48:12.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.30993913092080266,
+      "crawledAt": "2026-12-06T13:09:51.163Z",
+      "id": "9kpml4",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8997793197631836,
+          "index": 5,
+          "word": "Python",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion seeking help or recommendations on AI-related topics.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:12:26.462Z"
+    },
+    {
+      "title": "Your AI Agent Is Slow. Trace the Request Before Adding GPUs",
+      "url": "https://pub.towardsai.net/ai-agent-latency-aks-8661a28ef9d5?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-06T10:48:07.000Z",
+      "metaDescription": "Separate model startup, prompt prefill, and tool latency on AKS, then use cost per successful task to choose what to scale.\nContinue reading on Towards AI »",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.972823030025161,
+      "crawledAt": "2026-12-06T13:09:51.322Z",
+      "id": "c1c6fn",
+      "entities": [],
+      "summary": " Separate model startup, prompt prefill, and tool latency on AKS. Then use cost per successful task to choose what to scale.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:12:39.978Z"
+    },
+    {
+      "title": "5 Cybersecurity Projects I Wish I Had Built When I Started Hacking",
+      "url": "https://python.plainenglish.io/5-cybersecurity-projects-i-wish-i-had-built-when-i-started-hacking-1b62262da3b6?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-06T10:47:40.000Z",
+      "metaDescription": "Practical Python projects that teach you how attackers think, automate security tasks, and understand how defenders protect real-world…\nContinue reading on Python in Plain English »",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.27194400059978174,
+      "crawledAt": "2026-12-06T13:09:58.534Z",
+      "id": "i5trbu",
+      "entities": [],
+      "summary": " Practical Python projects teach you how attackers think, automate security tasks, and understand how defenders protect real-world.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:12:47.593Z"
+    },
+    {
+      "title": "CellGemma: How Google’s AI Predicts Human Cell Responses to Treatments",
+      "url": "https://pub.towardsai.net/cellgemma-how-googles-ai-predicts-human-cell-responses-to-treatments-f2f46c22476d?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-06T10:45:43.000Z",
+      "metaDescription": "Inside the virtual-cell model helping researchers screen drugs and investigate potential cancer-treatment strategies.\nContinue reading on Towards AI »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.2825284233591132,
+      "crawledAt": "2026-12-06T13:09:51.456Z",
+      "id": "beboh0",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.993812084197998,
+          "index": 7,
+          "word": "Google",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The virtual-cell model helps researchers screen drugs and find out how to treat cancer. The model is based on a model of a virtual-crowded environment.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:12:59.025Z"
+    },
+    {
+      "title": "How to Become an AI Engineer in 2027",
+      "url": "https://ai.plainenglish.io/how-to-become-an-ai-engineer-in-2027-ce8091f0f708?source=rss----78d064101951---4",
+      "source": "AI in Plain English",
+      "source_domain": "ai.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-06T09:29:53.000Z",
+      "metaDescription": "A 12-week roadmap for building, testing, and deploying one AI project you can defend in an interview.\nContinue reading on Artificial Intelligence in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.25426542495246235,
+      "crawledAt": "2026-12-06T13:09:53.376Z",
+      "id": "xuw8qh",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9201988577842712,
+          "index": 6,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9507639408111572,
+          "index": 7,
+          "word": "Engineer",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " A 12-week roadmap for building, testing, and deploying one AI project you can defend in an interview. A 12 week roadmap forBuilding, testing and deploying an AI project.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:13:22.017Z"
+    },
     {
       "title": "US official: China tested a new kind of space weapon nobody else has",
       "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
@@ -431,6 +874,153 @@
       "summary": "12 Data Architecture Patterns Every Data Engineer Should Understand in 2026. From Medallion Architecture to Data Mesh, learn how to build…",
       "language": "en",
       "processed_at": "2026-12-05T17:03:20.512Z"
+    },
+    {
+      "title": "Bitwise Operators in Python",
+      "url": "https://realpython.com/python-bitwise-operators/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-05T14:00:00.000Z",
+      "metaDescription": "Computers store all kinds of information as a stream of binary digits called bits. Whether you’re working with text, images, or videos, they all boil down to ones and zeros. Python’s bitwise operators",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.3101551545845042,
+      "crawledAt": "2026-12-06T13:10:33.608Z",
+      "id": "agtykx",
+      "entities": [],
+      "summary": " Computers store binary digits as a stream of binary digits called bits. They all boil down to ones and zeros.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:13:45.484Z"
+    },
+    {
+      "title": "Get Started With Django User Management",
+      "url": "https://realpython.com/django-user-management/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-05T14:00:00.000Z",
+      "metaDescription": "Django user management allows you to integrate user authentication and management into your web applications. By using Django, you can leverage the framework’s built-in authentication system to manage",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.30465429152401147,
+      "crawledAt": "2026-12-06T13:10:33.752Z",
+      "id": "f37lyl",
+      "entities": [],
+      "summary": " Django user management allows you to integrate user authentication and management into your web applications. By using Django, you can leverage the framework’s built-in authentication system to manage your web apps.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:13:57.649Z"
+    },
+    {
+      "title": "Writing Comments in Python",
+      "url": "https://realpython.com/python-comments-guide/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-05T14:00:00.000Z",
+      "metaDescription": "When writing code in Python, it’s important to make sure that others can understand your code. Giving variables obvious names, defining explicit functions, and organizing your code are all great ways ",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.37654113715225235,
+      "crawledAt": "2026-12-06T13:10:33.904Z",
+      "id": "yp9nsx",
+      "entities": [],
+      "summary": "When writing code in Python, it’s important to make sure that others can understand your code. Giving variables obvious names, defining explicit functions and organizing your code are all great ways.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:14:10.742Z"
+    },
+    {
+      "title": "Build a Hangman Game for the Command Line in Python",
+      "url": "https://realpython.com/python-hangman/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-05T14:00:00.000Z",
+      "metaDescription": "Many people learn basic language and word skills by playing the game of hangman. First mentioned in print in the late nineteenth century and popularized in international media as the game show Wheel o",
+      "category": "infrastructure",
+      "difficulty": 5,
+      "confidence": 0.2885061530933437,
+      "crawledAt": "2026-12-06T13:10:34.056Z",
+      "id": "cro2k0",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9879227876663208,
+          "index": 4,
+          "word": "Hang",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9940395951271057,
+          "index": 5,
+          "word": "##man",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9958170652389526,
+          "index": 6,
+          "word": "Game",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-LOC",
+          "score": 0.978863000869751,
+          "index": 12,
+          "word": "Python",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The game of hangman was first mentioned in print in the late 1800s. The game was popularized by the game show Wheel o'O'O.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:14:22.596Z"
+    },
+    {
+      "title": "How to Manage Python Projects With pyproject.toml",
+      "url": "https://realpython.com/python-pyproject-toml/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-05T14:00:00.000Z",
+      "metaDescription": "The pyproject.toml file simplifies Python project configuration by unifying package setup, managing dependencies, and streamlining builds. In this tutorial, you’ll learn how it can improve your day-to",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.30821982017451,
+      "crawledAt": "2026-12-06T13:10:34.416Z",
+      "id": "nupcnk",
+      "entities": [],
+      "summary": " The pyproject.toml file simplifies project configuration by unifying package setup, managing dependencies, and streamlining builds.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:14:48.429Z"
+    },
+    {
+      "title": "Python Practice Problems: Get Ready for Your Next Interview",
+      "url": "https://realpython.com/python-practice-problems/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-05T14:00:00.000Z",
+      "metaDescription": "Are you a Python developer brushing up on your skills before an interview? If so, then this tutorial will usher you through a series of Python practice problems meant to simulate common coding test sc",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.2928629702004824,
+      "crawledAt": "2026-12-06T13:10:34.956Z",
+      "id": "qcb4dt",
+      "entities": [],
+      "summary": " This tutorial will help you through a series of Python practice problems. It is meant to simulate common coding test problems.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:15:06.412Z"
     },
     {
       "title": "You Better Hope Ken Stanley Is Right #shorts",
@@ -7715,6 +8305,74 @@
       "summary": "Community discussion about AI developments and related topics.",
       "language": "en",
       "processed_at": "2026-12-04T20:48:32.686Z"
+    },
+    {
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "source": "Lex Fridman",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-01T20:53:53.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 6,
+      "confidence": 0.7909774193323503,
+      "crawledAt": "2026-12-06T13:10:03.208Z",
+      "id": "hkakgs",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.9877350330352783,
+          "index": 13,
+          "word": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9951907396316528,
+          "index": 14,
+          "word": "Human",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9876725077629089,
+          "index": 15,
+          "word": "Civil",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9938709735870361,
+          "index": 16,
+          "word": "##ization",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-PER",
+          "score": 0.8987618088722229,
+          "index": 18,
+          "word": "Lex",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9763764142990112,
+          "index": 19,
+          "word": "Fr",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-06T13:15:15.444Z"
     },
     {
       "title": "Elon Musk’s Neuralink Widens Its Lead in the Brain Implant Race",
@@ -27127,449 +27785,14 @@
       "summary": "In. It's one of five tasks in Real Python’s informal model comparison. It is one of the five tasks that we asked Inkling 2 Mini to do.",
       "language": "en",
       "processed_at": "2026-11-21T21:37:29.475Z"
-    },
-    {
-      "title": "Censored vs. Truncated Regression in Python, Explained",
-      "url": "https://towardsdatascience.com/censored-vs-truncated-regression-in-python-explained/",
-      "source": "Towards Data Science",
-      "source_domain": "towardsdatascience.com",
-      "source_category": "tutorial",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T13:00:00.000Z",
-      "metaDescription": "A simulated salary survey shows OLS shrinking a $5k-per-year effect to $3.2k, then recovers it with Tobit and truncated likelihoods built from scratch.\nThe post Censored vs. Truncated Regression in Py",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.2861474888450255,
-      "crawledAt": "2026-11-21T21:33:30.716Z",
-      "id": "k20oee",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.886176347732544,
-          "index": 11,
-          "word": "Python",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " simulated salary survey shows OLS shrinking a $5k-per-year effect to $3.2k, then recovers it with Tobit and truncated likelihoods built from scratch.",
-      "language": "en",
-      "processed_at": "2026-11-21T21:37:52.973Z"
-    },
-    {
-      "title": "“Race realism” isn’t realistic—and it isn’t good science",
-      "url": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-      "source": "Ars Technica",
-      "source_domain": "arstechnica.com",
-      "source_category": "news",
-      "source_priority": "medium",
-      "pubDate": "2026-11-21T12:01:13.000Z",
-      "metaDescription": "Modern genetics does not support claims of innate racial differences in intelligence.",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.33773902355008656,
-      "crawledAt": "2026-11-21T12:22:43.269Z",
-      "id": "ltoimx",
-      "entities": [],
-      "summary": " Modern genetics do not support claims of innate racial differences in intelligence. Modern genetics does not support such claims. Modern Genetics does not back claims of racial differences.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:24:17.620Z"
-    },
-    {
-      "title": "Mathematics for Data Science: The Complete Mathematical Foundation You Actually Need",
-      "url": "https://python.plainenglish.io/mathematics-for-data-science-the-complete-mathematical-foundation-you-actually-need-41978345e522?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-11-21T06:41:50.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 5,
-      "confidence": 0.2521610122707311,
-      "crawledAt": "2026-11-21T12:23:21.423Z",
-      "id": "bio2c3",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.9808800220489502,
-          "index": 4,
-          "word": "Science",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9737629890441895,
-          "index": 8,
-          "word": "Mathematical",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9910558462142944,
-          "index": 9,
-          "word": "Foundation",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:24:29.966Z"
-    },
-    {
-      "title": "10 Brand New AI Tools That Could Change How You Work",
-      "url": "https://python.plainenglish.io/10-brand-new-ai-tools-that-could-change-how-you-work-6dbfb692b0e7?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-11-21T06:31:08.000Z",
-      "metaDescription": "These newly launched AI tools can automate tasks, build applications, create 3D worlds, and do things you probably haven’t tried yet.\nContinue reading on Python in Plain English »",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.493717911807195,
-      "crawledAt": "2026-11-21T12:23:22.021Z",
-      "id": "5u1ddp",
-      "entities": [],
-      "summary": "New AI tools can automate tasks, build applications, create 3D worlds, and do things you probably haven't tried yet.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:09.006Z"
-    },
-    {
-      "title": "Eight AI Agents Against the Evidence",
-      "url": "https://pub.towardsai.net/originally-published-on-mounir-raji-dev-830742da1b11?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:47:40.000Z",
-      "metaDescription": "",
-      "category": "ai-agents",
-      "difficulty": 5,
-      "confidence": 0.9679155956005756,
-      "crawledAt": "2026-11-21T12:23:19.323Z",
-      "id": "hlyef5",
-      "entities": [
-        {
-          "entity": "I-ORG",
-          "score": 0.9204865097999573,
-          "index": 4,
-          "word": "Against",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.938894510269165,
-          "index": 5,
-          "word": "the",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.950340986251831,
-          "index": 6,
-          "word": "Evidence",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:09.084Z"
-    },
-    {
-      "title": "Building Cross-Language AI Agents with Spring AI, Google ADK, and A2A",
-      "url": "https://pub.towardsai.net/building-cross-language-ai-agents-with-spring-ai-google-adk-and-a2a-958f9598a9b4?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:47:38.000Z",
-      "metaDescription": "",
-      "category": "ai-agents",
-      "difficulty": 6,
-      "confidence": 0.9671742789956903,
-      "crawledAt": "2026-11-21T12:23:19.401Z",
-      "id": "71akbl",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.8797470331192017,
-          "index": 2,
-          "word": "Cross",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9359994530677795,
-          "index": 4,
-          "word": "Language",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "B-ORG",
-          "score": 0.9915198683738708,
-          "index": 11,
-          "word": "Google",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9685361981391907,
-          "index": 12,
-          "word": "AD",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "B-ORG",
-          "score": 0.9619091153144836,
-          "index": 16,
-          "word": "A2",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:09.251Z"
-    },
-    {
-      "title": "Demystifying Physical AI: A Deep Dive into VLA Architectures, Action Chunking, and Split Inference",
-      "url": "https://pub.towardsai.net/demystifying-physical-ai-a-deep-dive-into-vla-architectures-action-chunking-and-split-inference-6dad217b250a?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:47:37.000Z",
-      "metaDescription": "",
-      "category": "creative-ai",
-      "difficulty": 5,
-      "confidence": 0.33033008835749217,
-      "crawledAt": "2026-11-21T12:23:19.491Z",
-      "id": "4kfhxk",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.9341910481452942,
-          "index": 19,
-          "word": "Chun",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:09.467Z"
-    },
-    {
-      "title": "How Many RAG Users Fit on One GPU? A Five-Step Check",
-      "url": "https://pub.towardsai.net/how-many-rag-users-fit-on-one-gpu-a-five-step-check-4a347ee00019?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:47:35.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 3,
-      "confidence": 0.29585291767262284,
-      "crawledAt": "2026-11-21T12:23:19.563Z",
-      "id": "9j6iti",
-      "entities": [],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:09.638Z"
-    },
-    {
-      "title": "KV Cache Size: How Many Users Fit on One GPU?",
-      "url": "https://pub.towardsai.net/kv-cache-size-how-many-users-fit-on-one-gpu-76bcd3c02ee9?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:47:33.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 4,
-      "confidence": 0.2874844155035049,
-      "crawledAt": "2026-11-21T12:23:19.631Z",
-      "id": "eeap3r",
-      "entities": [
-        {
-          "entity": "I-ORG",
-          "score": 0.8245036602020264,
-          "index": 3,
-          "word": "C",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:09.785Z"
-    },
-    {
-      "title": "FRYDAY #14 : Which AI-Found Security Holes Would You Patch First?",
-      "url": "https://pub.towardsai.net/fryday-14-which-ai-found-security-holes-would-you-patch-first-3f186fade9b2?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:47:31.000Z",
-      "metaDescription": "",
-      "category": "ai-agents",
-      "difficulty": 3,
-      "confidence": 0.31825487525116614,
-      "crawledAt": "2026-11-21T12:23:19.710Z",
-      "id": "vlvp2o",
-      "entities": [],
-      "summary": "Community discussion seeking help or recommendations on AI-related topics.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:09.953Z"
-    },
-    {
-      "title": "What Stays Constant While the AI Tools Keep Changing",
-      "url": "https://pub.towardsai.net/what-stays-constant-while-the-ai-tools-keep-changing-eb144c06b231?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:28:14.000Z",
-      "metaDescription": "The engineering principles that matter when AI starts writing, changing and influencing the software we build.\nContinue reading on Towards AI »",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.3017712455624761,
-      "crawledAt": "2026-11-21T12:23:19.829Z",
-      "id": "322so5",
-      "entities": [],
-      "summary": " The engineering principles that matter when AI starts writing, changing and influencing the software we build. The principles thatmatter when AI begins writing, change and influencing our software we built.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:21.474Z"
-    },
-    {
-      "title": "This AI Model Was Trained to Stay Quiet in a Group Chat",
-      "url": "https://pub.towardsai.net/this-ai-model-was-trained-to-stay-quiet-in-a-group-chat-c4398ccd9eca?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:22:54.000Z",
-      "metaDescription": "Humans&’s Ampersand v0.1 can choose to speak or pass.\nContinue reading on Towards AI »",
-      "category": "tutorial-guide",
-      "difficulty": 5,
-      "confidence": 0.42073284495740587,
-      "crawledAt": "2026-11-21T12:23:19.953Z",
-      "id": "if6ed6",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.983943521976471,
-          "index": 2,
-          "word": "AI",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " Humans&’s Ampersand v0.1 can choose to speak or pass. Read more on Towards AI.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:29.998Z"
-    },
-    {
-      "title": "This 27-Billion-Parameter AI Model Imagines What a Robot Will See Before It Moves",
-      "url": "https://pub.towardsai.net/this-27-billion-parameter-ai-model-imagines-what-a-robot-will-see-before-it-moves-0c5cc1137b53?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T05:20:03.000Z",
-      "metaDescription": "Runway’s newly open-sourced Praxis-1 predicts future video and robot actions together. Its most interesting result is not a benchmark…\nContinue reading on Towards AI »",
-      "category": "infrastructure",
-      "difficulty": 5,
-      "confidence": 0.2549795327757539,
-      "crawledAt": "2026-11-21T12:23:20.137Z",
-      "id": "ai471c",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.8652684688568115,
-          "index": 9,
-          "word": "AI",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " Runway’s new open-sourced Praxis-1 predicts future video and robot actions together.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:40.912Z"
-    },
-    {
-      "title": "The Future of Agents with Harrison Chase",
-      "url": "https://www.youtube.com/watch?v=GojQtxCT3dg",
-      "source": "LangChain",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-11-21T02:26:38.000Z",
-      "metaDescription": "",
-      "category": "creative-ai",
-      "difficulty": 5,
-      "confidence": 0.7187948906982183,
-      "crawledAt": "2026-11-21T12:23:35.735Z",
-      "id": "ypow7d",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.9024686813354492,
-          "index": 3,
-          "word": "of",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9173659682273865,
-          "index": 4,
-          "word": "Agents",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "B-PER",
-          "score": 0.999199628829956,
-          "index": 6,
-          "word": "Harrison",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-PER",
-          "score": 0.9988408088684082,
-          "index": 7,
-          "word": "Chase",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-21T12:25:40.992Z"
     }
   ],
-  "processedAt": "2026-12-06T01:37:21.965Z",
+  "processedAt": "2026-12-06T13:15:15.446Z",
   "categories": [
-    "product-launch",
     "creative-ai",
     "infrastructure",
     "ai-agents",
+    "product-launch",
     "safety-ethics",
     "developer-tool",
     "model-release",
@@ -27578,9 +27801,9 @@
     "industry-news"
   ],
   "processingMethod": "ai-powered",
-  "newArticlesProcessed": 5,
-  "existingArticlesKept": 890,
+  "newArticlesProcessed": 21,
+  "existingArticlesKept": 875,
   "cleanupApplied": true,
-  "cleanedUpCount": 20,
+  "cleanedUpCount": 14,
   "rollingWindowDays": 15
 }
