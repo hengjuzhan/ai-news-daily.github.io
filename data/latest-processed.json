@@ -1,9 +1,407 @@
 {
-  "crawledAt": "2026-12-17T20:27:25.021Z",
+  "crawledAt": "2026-12-18T04:56:35.191Z",
   "totalSources": 70,
-  "totalArticles": 1042,
+  "totalArticles": 1038,
   "aiFilterUsed": true,
   "articles": [
+    {
+      "title": "Testing LLM Architectures, Part 2: Reasoning",
+      "url": "https://pub.towardsai.net/testing-llm-architectures-part-2-reasoning-04b190f7c3b5?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T03:07:03.000Z",
+      "metaDescription": "",
+      "category": "infrastructure",
+      "difficulty": 5,
+      "confidence": 0.4174499806516177,
+      "crawledAt": "2026-12-18T04:55:57.249Z",
+      "id": "uks8q7",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8248916864395142,
+          "index": 2,
+          "word": "LL",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.928378701210022,
+          "index": 3,
+          "word": "##M",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8056198954582214,
+          "index": 4,
+          "word": "Architecture",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:56:37.539Z"
+    },
+    {
+      "title": "Agent Skills: What They Are, How to Add One, and Why They Beat Fat Prompts",
+      "url": "https://pub.towardsai.net/agent-skills-what-they-are-how-to-add-one-and-why-they-beat-fat-prompts-0850fa220360?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T03:06:59.000Z",
+      "metaDescription": "Most people give AI agents new abilities by adding more instructions to their system prompts. They include every rule, example, and format…\nContinue reading on Towards AI »",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.8619692573510666,
+      "crawledAt": "2026-12-18T04:55:57.335Z",
+      "id": "s6iuir",
+      "entities": [],
+      "summary": " Most people give AI agents new abilities by adding more instructions to their system prompts. They include every rule, example, and format, and formats.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:56:48.378Z"
+    },
+    {
+      "title": "AI Agent Anatomy: From the Next Token to a Controlled Execution Loop",
+      "url": "https://pub.towardsai.net/ai-agent-anatomy-from-the-next-token-to-a-controlled-execution-loop-73c53c25a327?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T03:06:53.000Z",
+      "metaDescription": "One simulated checkout incident, nine mechanism demonstrations, and three controlled local studies.\nContinue reading on Towards AI »",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.9920435323614996,
+      "crawledAt": "2026-12-18T04:55:57.402Z",
+      "id": "mmrjtz",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9566946625709534,
+          "index": 1,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9445070624351501,
+          "index": 2,
+          "word": "Agent",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " One simulated checkout incident, nine mechanism demonstrations, and three controlled local studies. One simulated shopping experience, nine demonstration demonstrations, three controlled studies.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:56:56.543Z"
+    },
+    {
+      "title": "Your AI Agent Scored Higher After a Prompt Change. Was It Luck?",
+      "url": "https://pub.towardsai.net/ai-agent-prompt-change-real-gain-or-luck-a879edcfcc3b?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T03:06:48.000Z",
+      "metaDescription": "How to tell a real gain from noise with a short Python script, before you ship, switch models, or pay for fine-tuning\nContinue reading on Towards AI »",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.971018796736471,
+      "crawledAt": "2026-12-18T04:55:57.482Z",
+      "id": "6474h7",
+      "entities": [],
+      "summary": "Short Python script can tell a real gain from noise with a short Python script. Before you ship, switch models, or pay for fine-tuning.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:57:06.140Z"
+    },
+    {
+      "title": "Spec-Driven Development — Plan Mode or an SDD Framework: Spec Kit, OpenSpec, Kiro, BMAD and…",
+      "url": "https://pub.towardsai.net/spec-driven-development-plan-mode-or-an-sdd-framework-spec-kit-openspec-kiro-bmad-and-095bd6699231?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T03:06:43.000Z",
+      "metaDescription": "Plan mode as the starting point, four signals that it’s not enough, and which framework answers which. With a decision matrix.\nContinue reading on Towards AI »",
+      "category": "developer-tool",
+      "difficulty": 7,
+      "confidence": 0.9708530976389009,
+      "crawledAt": "2026-12-18T04:55:57.579Z",
+      "id": "m5wjhj",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8994976282119751,
+          "index": 9,
+          "word": "Mode",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9181439876556396,
+          "index": 12,
+          "word": "SD",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9926007390022278,
+          "index": 13,
+          "word": "##D",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9548854827880859,
+          "index": 14,
+          "word": "Framework",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8308178186416626,
+          "index": 18,
+          "word": "Kit",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9706819653511047,
+          "index": 21,
+          "word": "##S",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8298464417457581,
+          "index": 22,
+          "word": "##pec",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Plan mode as the starting point, four signals that it’s not enough, and which framework answers which. With a decision matrix, the decision matrix will be revealed.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:57:15.917Z"
+    },
+    {
+      "title": "How to Build Your First AI Agent Without Coding",
+      "url": "https://pub.towardsai.net/how-to-build-your-first-ai-agent-without-coding-step-by-step-beginner-guide-6ef105d787ae?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T03:06:41.000Z",
+      "metaDescription": "No coding degree required. Learn what AI agents really are, which tasks to hand over first, how to build one in four weeks, and how to…\nContinue reading on Towards AI »",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9458678146763875,
+      "crawledAt": "2026-12-18T04:55:57.670Z",
+      "id": "hjyvyz",
+      "entities": [],
+      "summary": " No coding degree required. Learn what AI agents really are, which tasks to hand over first. Learn how to build one in four weeks.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:57:24.349Z"
+    },
+    {
+      "title": "Access your dot on Apple Watch",
+      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T02:54:31.000Z",
+      "metaDescription": "",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.26435646503692845,
+      "crawledAt": "2026-12-18T04:56:10.546Z",
+      "id": "9zhnxm",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9907469153404236,
+          "index": 5,
+          "word": "Apple",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9816818237304688,
+          "index": 6,
+          "word": "Watch",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:57:49.229Z"
+    },
+    {
+      "title": "The Insane Things People Are Doing With ChatGPT Skydive",
+      "url": "https://generativeai.pub/the-insane-things-people-are-doing-with-chatgpt-skydive-9f0121296754?source=rss----440100e76000---4",
+      "source": "Generative AI",
+      "source_domain": "generativeai.pub",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T01:40:53.000Z",
+      "metaDescription": "It filled out my job applications. Others used it to win at Clash Royale, control a robot, and build a free open-source copy of Skydive.\nContinue reading on Generative AI »",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.30251955856084484,
+      "crawledAt": "2026-12-18T04:56:03.723Z",
+      "id": "lytm75",
+      "entities": [],
+      "summary": " A free open-source version of Skydive is available for free. The free version of the Skydived version is available online.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:58:09.077Z"
+    },
+    {
+      "title": "What’s new for ChatGPT plugin developers",
+      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T01:18:17.000Z",
+      "metaDescription": "",
+      "category": "developer-tool",
+      "difficulty": 4,
+      "confidence": 0.781229282646532,
+      "crawledAt": "2026-12-18T04:56:10.582Z",
+      "id": "cucrjl",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.8991909027099609,
+          "index": 6,
+          "word": "Cha",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Discussion about AI models and tools mentioned in the title.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:58:09.136Z"
+    },
+    {
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source": "Hugging Face Blog",
+      "source_domain": "huggingface.co",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T22:51:03.000Z",
+      "metaDescription": "",
+      "category": "model-release",
+      "difficulty": 8,
+      "confidence": 0.9750095289212939,
+      "crawledAt": "2026-12-18T04:55:32.714Z",
+      "id": "g74ck3",
+      "entities": [
+        {
+          "entity": "I-ORG",
+          "score": 0.9280527830123901,
+          "index": 11,
+          "word": "##ot",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:58:27.200Z"
+    },
+    {
+      "title": "Keep the day moving | with ChatGPT",
+      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T22:32:30.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.262655648498646,
+      "crawledAt": "2026-12-18T04:56:10.617Z",
+      "id": "30yw4q",
+      "entities": [],
+      "summary": "Discussion about AI models and tools mentioned in the title.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:58:27.298Z"
+    },
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "source": "Wired AI",
+      "source_domain": "wired.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T21:19:42.000Z",
+      "metaDescription": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.",
+      "category": "ai-agents",
+      "difficulty": 6,
+      "confidence": 0.28358867358730155,
+      "crawledAt": "2026-12-18T04:55:42.168Z",
+      "id": "pbmfwy",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9175240397453308,
+          "index": 3,
+          "word": "Fed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8676338195800781,
+          "index": 11,
+          "word": "Lives",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " This week, we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick's Senate hearing.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:58:45.710Z"
+    },
+    {
+      "title": "Celebrate the holidays with this nanoscale Christmas tree",
+      "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-17T20:51:14.000Z",
+      "metaDescription": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.34408009547251783,
+      "crawledAt": "2026-12-18T04:55:38.844Z",
+      "id": "qod820",
+      "entities": [],
+      "summary": " The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape. The structure is similar to a Christmas Christmas tree.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:59:14.902Z"
+    },
     {
       "title": "3D Geometry: How Computers Represent Shapes and what AI Can Learn from Them",
       "url": "https://pub.towardsai.net/3d-geometry-how-computers-represent-shapes-and-what-ai-can-learn-from-them-f86663148e01?source=rss----98111c9905da---4",
@@ -2452,6 +2850,169 @@
       "processed_at": "2026-12-17T20:36:49.202Z"
     },
     {
+      "title": "Neural Posterior Inference by Bayesian-Informed Losses",
+      "url": "https://arxiv.org/abs/2612.25367",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.25367v1 Announce Type: new \nAbstract: Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates, but accurate inference often requires ",
+      "category": "safety-ethics",
+      "difficulty": 6,
+      "confidence": 0.28567866478947623,
+      "crawledAt": "2026-12-18T04:56:27.768Z",
+      "id": "785vh9",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9055206179618835,
+          "index": 10,
+          "word": "Bay",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Bayesian inverse problems provide principled image reconstruction together with posterior uncertainty estimates. But accurate inference often requires more accurate estimates.",
+      "language": "en",
+      "processed_at": "2026-12-18T04:59:30.926Z"
+    },
+    {
+      "title": "Hindsight Process Reward Modeling for Reinforcement Learning of Multi-turn LLM Agents",
+      "url": "https://arxiv.org/abs/2612.25436",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.25436v1 Announce Type: new \nAbstract: Process reward models (PRMs) are commonly employed to provide step-level rewards for training multi-turn LLM agents with reinforcement learning (RL). I",
+      "category": "safety-ethics",
+      "difficulty": 4,
+      "confidence": 0.2563490669086418,
+      "crawledAt": "2026-12-18T04:56:28.283Z",
+      "id": "ujzfni",
+      "entities": [],
+      "summary": " Process reward models are commonly used to train new agents. They are used to provide rewards for training new agents with reinforcement learning.",
+      "language": "en",
+      "processed_at": "2026-12-18T05:00:19.824Z"
+    },
+    {
+      "title": "Induced Correlation Mixture-of-Experts in Federated Fusion",
+      "url": "https://arxiv.org/abs/2612.25509",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.25509v1 Announce Type: new \nAbstract: Ensemble methods, including Mixture-of-Experts (MoE), are widely used in modern fusion systems. When experts produce highly correlated outputs, however",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.321648502451368,
+      "crawledAt": "2026-12-18T04:56:28.566Z",
+      "id": "1wcjwg",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9596821069717407,
+          "index": 15,
+          "word": "Fed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9652820825576782,
+          "index": 16,
+          "word": "##erated",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9303883910179138,
+          "index": 17,
+          "word": "Fusion",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Mixture-of-Experts, including Mixture-Of-Experts (MoE), are widely used in fusion systems. When experts produce highly correlated outputs, however, they produce highly correlation outputs.",
+      "language": "en",
+      "processed_at": "2026-12-18T05:00:48.433Z"
+    },
+    {
+      "title": "Stable Sample Compression and Recursive Teaching at Finite Littlestone Dimension",
+      "url": "https://arxiv.org/abs/2612.25536",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.25536v1 Announce Type: new \nAbstract: For a binary class of VC dimension $d\\ge 1$ and finite Littlestone dimension $\\ell$, we prove a common upper bound of $O(d\\log^3(2+\\ell/d))$ on stable ",
+      "category": "tutorial-guide",
+      "difficulty": 4,
+      "confidence": 0.39014323522945427,
+      "crawledAt": "2026-12-18T04:56:28.694Z",
+      "id": "93j8vx",
+      "entities": [
+        {
+          "entity": "I-ORG",
+          "score": 0.8144736289978027,
+          "index": 16,
+          "word": "##ite",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The new class is a binary class of the Littlestone class. The class is based on the size of the class.",
+      "language": "en",
+      "processed_at": "2026-12-18T05:00:58.867Z"
+    },
+    {
+      "title": "Motor Imagery EEG Signal Classification Using Machine Learning for Brain-Computer Interfaces: A Comparative Analysis",
+      "url": "https://arxiv.org/abs/2612.25547",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.25547v1 Announce Type: new \nAbstract: This paper focuses on the classification of motor imagery for EEG-based brain-computer interface (BCI) applications using machine learning. This techno",
+      "category": "research-paper",
+      "difficulty": 7,
+      "confidence": 0.312344936532443,
+      "crawledAt": "2026-12-18T04:56:29.031Z",
+      "id": "kroikf",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8219432830810547,
+          "index": 9,
+          "word": "Machine",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.975637674331665,
+          "index": 10,
+          "word": "Learning",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.8640076518058777,
+          "index": 12,
+          "word": "Brain",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " This paper focuses on the classification of EEG-based brain-computer interface (BCI) applications using machine learning.",
+      "language": "en",
+      "processed_at": "2026-12-18T05:01:25.662Z"
+    },
+    {
       "title": "How MIXI uses Codex to test games and help employees build software",
       "url": "https://www.youtube.com/watch?v=UOM938uBhm0",
       "source": "OpenAI",
@@ -2672,6 +3233,50 @@
       "summary": " Scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology.",
       "language": "en",
       "processed_at": "2026-12-17T20:36:56.678Z"
+    },
+    {
+      "title": "CISA says this 2025 Next.js bypass is being exploited. Find CVE-2025-29927 in your code",
+      "url": "https://sourcegraph.com/blog/nextjs-cve-2025-29927-find-middleware-bypass",
+      "source": "Sourcegraph Blog",
+      "source_domain": "sourcegraph.com",
+      "source_category": "developer",
+      "source_priority": "medium",
+      "pubDate": "2026-12-17T00:00:00.000Z",
+      "metaDescription": "Next.js patched this middleware bypass in March 2025, and CISA added it to its exploited list on December 16, 2026. Find apps still on affected versions and routes that rely on middleware alone.",
+      "category": "infrastructure",
+      "difficulty": 5,
+      "confidence": 0.25962772908046994,
+      "crawledAt": "2026-12-18T04:56:22.264Z",
+      "id": "h9y434",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9987474679946899,
+          "index": 1,
+          "word": "C",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9365475177764893,
+          "index": 2,
+          "word": "##IS",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9955081939697266,
+          "index": 3,
+          "word": "##A",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " CISA added it to its exploited list on December 16, 2026. Find apps still on affected versions and routes that rely on middleware alone.",
+      "language": "en",
+      "processed_at": "2026-12-18T05:01:48.381Z"
     },
     {
       "title": "Messi asks ChatGPT to plan a family vacation",
@@ -33164,876 +33769,25 @@
       "summary": " Chief AI Officer Oz Benamram explains how AI can help lawyers draw on the firm's prior work. He says it could help lawyers keep legal judgment in their hands.",
       "language": "en",
       "processed_at": "2026-12-04T10:19:02.874Z"
-    },
-    {
-      "title": "Born Attention is Linear: Exact Sub-Quadratic Attention and Constant-State Inference from Quantum Measurement",
-      "url": "https://arxiv.org/abs/2612.02459",
-      "source": "arXiv Machine Learning",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02459v1 Announce Type: new \nAbstract: Softmax attention costs O(T^2) in sequence length because the exponential kernel has no finite feature map, so linear-time variants approximate it. We ",
-      "category": "research-paper",
-      "difficulty": 5,
-      "confidence": 0.27709505782160804,
-      "crawledAt": "2026-12-03T18:00:43.681Z",
-      "id": "a3w9kl",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.8048746585845947,
-          "index": 28,
-          "word": "Me",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The exponential kernel has no finite feature map, so linear-time variants approximate it. arXiv:2612.02459v1.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:09:58.655Z"
-    },
-    {
-      "title": "Convolutional Neural Network-Driven Item Response Theory: Mechanisms for Accuracy Improvement in Computerized Adaptive Testing",
-      "url": "https://arxiv.org/abs/2612.02461",
-      "source": "arXiv Machine Learning",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02461v1 Announce Type: new \nAbstract: To address the limitations of traditional Item Response Theory (IRT) in Computerized Adaptive Testing (CAT), such as insufficient parameter estimation ",
-      "category": "infrastructure",
-      "difficulty": 7,
-      "confidence": 0.275933015946865,
-      "crawledAt": "2026-12-03T18:00:44.041Z",
-      "id": "2z3ddt",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.9198335409164429,
-          "index": 5,
-          "word": "N",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.865775465965271,
-          "index": 7,
-          "word": "##al",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9704989790916443,
-          "index": 8,
-          "word": "Network",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.91319340467453,
-          "index": 28,
-          "word": "##ized",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9423436522483826,
-          "index": 29,
-          "word": "Ada",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8436054587364197,
-          "index": 32,
-          "word": "Testing",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Computerized Adaptive Testing (CAT) in Computerized Adaptation Testing (IRT) to address the limitations of traditional Item Response Theory (IRT), such as insufficient parameter estimation.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:10:17.143Z"
-    },
-    {
-      "title": "SOM-Gold: Comparative Representation Learning Framework for Hyperspectral Mineral Exploration",
-      "url": "https://arxiv.org/abs/2612.02464",
-      "source": "arXiv Machine Learning",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02464v1 Announce Type: new \nAbstract: Unsupervised machine learning methods have played a prominent role in hyperspectral mineral exploration, where labelled geological data are scarce and ",
-      "category": "developer-tool",
-      "difficulty": 8,
-      "confidence": 0.47976814273371376,
-      "crawledAt": "2026-12-03T18:00:44.638Z",
-      "id": "327vxs",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.9892109036445618,
-          "index": 7,
-          "word": "Rep",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8238875865936279,
-          "index": 8,
-          "word": "##res",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9866668581962585,
-          "index": 9,
-          "word": "##entation",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9931501746177673,
-          "index": 10,
-          "word": "Learning",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9475439786911011,
-          "index": 11,
-          "word": "Framework",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9355983734130859,
-          "index": 15,
-          "word": "##spect",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8687939047813416,
-          "index": 16,
-          "word": "##ral",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9647284746170044,
-          "index": 17,
-          "word": "Mine",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9284206628799438,
-          "index": 18,
-          "word": "##ral",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9361307621002197,
-          "index": 19,
-          "word": "Exploration",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Unsupervised machine learning methods have played a prominent role in the exploration of mineral exploration. The methods have been used in the past to learn more about geological exploration.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:10:49.999Z"
-    },
-    {
-      "title": "Tokens in Orbit: Collaborative Large AI Inference across Space, Aerial, and Ground Networks",
-      "url": "https://arxiv.org/abs/2612.02465",
-      "source": "arXiv Machine Learning",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02465v1 Announce Type: new \nAbstract: Large AI models are drastically reshaping human lives, but their surging inference demand is rapidly straining the existing ground-centric network-clou",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.3669230683764581,
-      "crawledAt": "2026-12-03T18:00:44.834Z",
-      "id": "q7luop",
-      "entities": [],
-      "summary": "Large AI models are reshaping the lives of people in the world. The demand for AI models is growing rapidly.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:10:57.923Z"
-    },
-    {
-      "title": "Predicting Sepsis in Low-Resource Environments: A Deployable, Light Mixture of Experts Model",
-      "url": "https://arxiv.org/abs/2612.02472",
-      "source": "arXiv Machine Learning",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02472v1 Announce Type: new \nAbstract: Background: Sepsis is a leading cause of mortality inside and outside hospital settings worldwide. Because laboratory panels require specialized equipm",
-      "category": "model-release",
-      "difficulty": 4,
-      "confidence": 0.30687561995094076,
-      "crawledAt": "2026-12-03T18:00:45.021Z",
-      "id": "m524re",
-      "entities": [],
-      "summary": " laboratory panels require specialized equipm equipment. Sepsis is a leading cause of mortality inside and outside hospital settings worldwide.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:11:06.476Z"
-    },
-    {
-      "title": "Identifiability of LLaMA-style decoders",
-      "url": "https://arxiv.org/abs/2612.02679",
-      "source": "arXiv Machine Learning",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02679v1 Announce Type: new \nAbstract: We prove that a LLaMA-style decoder, with pre-norm RMSNorm, skip connections, rotary positions, grouped-query attention, a causal mask, SwiGLU feed-for",
-      "category": "creative-ai",
-      "difficulty": 5,
-      "confidence": 0.44715720722672614,
-      "crawledAt": "2026-12-03T18:00:45.998Z",
-      "id": "tgonvv",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9967230558395386,
-          "index": 6,
-          "word": "LL",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8484018445014954,
-          "index": 7,
-          "word": "##a",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9559072852134705,
-          "index": 8,
-          "word": "##MA",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The first time a LLaMA-style decoder has been published. The first edition of this year's SwiGLU will feature a new version of this article.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:11:55.296Z"
-    },
-    {
-      "title": "ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments",
-      "url": "https://arxiv.org/abs/2612.02599",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02599v1 Announce Type: new \nAbstract: Reconstructing an outdoor driving scene requires assembling partially observed buildings, vehicles, and street objects into a coherent 3D world. We pro",
-      "category": "developer-tool",
-      "difficulty": 4,
-      "confidence": 0.6660208292640151,
-      "crawledAt": "2026-12-03T18:00:37.624Z",
-      "id": "dzb33l",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.8223476409912109,
-          "index": 6,
-          "word": "Agent",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The 3D world of 3D driving is a reality for the first time. The 3-D world is a \"world of 3-d\"",
-      "language": "en",
-      "processed_at": "2026-12-03T18:12:21.935Z"
-    },
-    {
-      "title": "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
-      "url": "https://arxiv.org/abs/2612.02631",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02631v1 Announce Type: new \nAbstract: Large language models (LLMs) can generate parametric CAD programs from text and images, but the generated programs often contain geometric errors. Thes",
-      "category": "infrastructure",
-      "difficulty": 3,
-      "confidence": 0.3998796271325045,
-      "crawledAt": "2026-12-03T18:00:38.793Z",
-      "id": "97vwz9",
-      "entities": [],
-      "summary": " Thes. Thes' new programs often contain geometric errors. Thes’s new programs can generate programs from text and images.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:13:07.380Z"
-    },
-    {
-      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
-      "url": "https://arxiv.org/abs/2612.02632",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02632v1 Announce Type: new \nAbstract: Diffusion transformers (DiTs) dominate visual generation, yet they still rely on guidance to produce high-quality samples, which comes with its own dra",
-      "category": "infrastructure",
-      "difficulty": 4,
-      "confidence": 0.3499586314817141,
-      "crawledAt": "2026-12-03T18:00:38.984Z",
-      "id": "91u1x9",
-      "entities": [],
-      "summary": "The new generation of visual artists has been created by the U.S. National Institute of Education. The U.N. Institute of Technology has a new generation in the U-S.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:13:19.569Z"
-    },
-    {
-      "title": "LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation",
-      "url": "https://arxiv.org/abs/2612.02684",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02684v1 Announce Type: new \nAbstract: Accurately rendering temporal composition is fundamental to text-to-video (T2V) generation. While recent efforts incorporate temporal structure for lon",
-      "category": "developer-tool",
-      "difficulty": 3,
-      "confidence": 0.36365397501818625,
-      "crawledAt": "2026-12-03T18:00:39.738Z",
-      "id": "521apt",
-      "entities": [],
-      "summary": "Recent efforts incorporate temporal structure for lon. arXiv: 2612.02684v1 Announce Type: new.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:13:56.317Z"
-    },
-    {
-      "title": "MultiChartNet: Task-Aware Data Generation for Multi-Panel Chart Understanding",
-      "url": "https://arxiv.org/abs/2612.02690",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02690v1 Announce Type: new \nAbstract: Understanding multi-panel charts requires vision-language models (VLMs) to integrate information across related views and perform complex reasoning bey",
-      "category": "developer-tool",
-      "difficulty": 3,
-      "confidence": 0.304224902095964,
-      "crawledAt": "2026-12-03T18:00:40.099Z",
-      "id": "wa79cg",
-      "entities": [],
-      "summary": "The. arXiv: 2612.02690v1 Announcement. arxiv:2612.02v1.026v1.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:14:17.483Z"
-    },
-    {
-      "title": "Imagine Before You Answer: Inference-Time Planning for Multi-Turn Dialogue",
-      "url": "https://arxiv.org/abs/2612.02814",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02814v1 Announce Type: new \nAbstract: RLHF-trained language models are typically optimized during training for the quality of individual responses and deployed with fixed parameters, withou",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.28816295350601473,
-      "crawledAt": "2026-12-03T18:00:40.897Z",
-      "id": "xd2375",
-      "entities": [],
-      "summary": " RLHF-trained language models are typically optimized during training for the quality of responses. The models are designed to be more accurate and more accurate.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:14:58.907Z"
-    },
-    {
-      "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
-      "url": "https://arxiv.org/abs/2612.02865",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02865v1 Announce Type: new \nAbstract: Safety-aligned large language models (LLMs) are thought to share a universal refusal direction across languages, but its robustness to multilingual ble",
-      "category": "creative-ai",
-      "difficulty": 5,
-      "confidence": 0.7329446868188169,
-      "crawledAt": "2026-12-03T18:00:41.679Z",
-      "id": "3hy0t",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.96762615442276,
-          "index": 19,
-          "word": "Multi",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9088709950447083,
-          "index": 20,
-          "word": "##ling",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9467249512672424,
-          "index": 21,
-          "word": "##ual",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The new language models are thought to share a universal refusal direction across languages. The new models have a multilingual ble.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:15:40.070Z"
-    },
-    {
-      "title": "A Brief Write Induces Sustained Reasoning: Jacobian Steering of Reasoning Modes",
-      "url": "https://arxiv.org/abs/2612.02867",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02867v1 Announce Type: new \nAbstract: We show that a brief activation intervention at one transformer layer can induce sustained reasoning behavior in Qwen3 models configured for non-thinki",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.2998960318321463,
-      "crawledAt": "2026-12-03T18:00:41.868Z",
-      "id": "mck9vp",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9609811305999756,
-          "index": 15,
-          "word": "Jacob",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Qwen3 models can induce sustained reasoning behavior in non-thinki models. A brief activation intervention at one transformer layer can induce the behavior.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:15:48.824Z"
-    },
-    {
-      "title": "Guide as You Go: Experience-Driven Streaming Guidance for Mathematical Reasoning",
-      "url": "https://arxiv.org/abs/2612.02997",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-03T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.02997v1 Announce Type: new \nAbstract: In multistep mathematical reasoning, each step builds on earlier ones. An early error can carry over to later steps and compound until the reasoning fa",
-      "category": "tutorial-guide",
-      "difficulty": 3,
-      "confidence": 0.8848551660415857,
-      "crawledAt": "2026-12-03T18:00:42.834Z",
-      "id": "wposc2",
-      "entities": [],
-      "summary": "In multistep mathematical reasoning, each step builds on earlier ones. An early error can carry over to later steps.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:16:32.959Z"
-    },
-    {
-      "title": "One more round of ideas | OpenAI at AWS re:Invent",
-      "url": "https://www.youtube.com/shorts/4WYkWDsXSRI",
-      "source": "OpenAI",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T02:47:25.000Z",
-      "metaDescription": "",
-      "category": "creative-ai",
-      "difficulty": 6,
-      "confidence": 0.33679075482427007,
-      "crawledAt": "2026-12-03T18:00:19.463Z",
-      "id": "fhkof9",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.997722864151001,
-          "index": 7,
-          "word": "Open",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9947659373283386,
-          "index": 8,
-          "word": "##A",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9726012349128723,
-          "index": 9,
-          "word": "##I",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "B-ORG",
-          "score": 0.9928717017173767,
-          "index": 11,
-          "word": "A",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9519599080085754,
-          "index": 12,
-          "word": "##WS",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:16:53.281Z"
-    },
-    {
-      "title": "How AI Rebuilds a Dead Person From Their WhatsApp Chats",
-      "url": "https://generativeai.pub/how-ai-rebuilds-a-dead-person-from-their-whatsapp-chats-cadc4e38d372?source=rss----440100e76000---4",
-      "source": "Generative AI",
-      "source_domain": "generativeai.pub",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T01:56:04.000Z",
-      "metaDescription": "Every griefbot starts as the same plain text file. What the model learns from it, and what it quietly invents, decides who answers back.\nContinue reading on Generative AI »",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.3699471819729346,
-      "crawledAt": "2026-12-03T18:00:08.503Z",
-      "id": "8dp58f",
-      "entities": [],
-      "summary": " Every griefbot starts as a plain text file. What the model learns from it, and what it invents, decides who answers back.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:17:01.355Z"
-    },
-    {
-      "title": "Building Pico Cam with Codex",
-      "url": "https://www.youtube.com/watch?v=RF7Tv4AF4tU",
-      "source": "OpenAI",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T01:06:40.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 5,
-      "confidence": 0.600085977699035,
-      "crawledAt": "2026-12-03T18:00:19.514Z",
-      "id": "25pbc6",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.9975573420524597,
-          "index": 2,
-          "word": "Pi",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.992440938949585,
-          "index": 3,
-          "word": "##co",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9925748109817505,
-          "index": 4,
-          "word": "Cam",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:17:01.432Z"
-    },
-    {
-      "title": "Context Retrieval: Memory for Agents | LangChain Academy",
-      "url": "https://www.youtube.com/shorts/_ruf0tHfOMo",
-      "source": "LangChain",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-03T00:19:16.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 6,
-      "confidence": 0.5244444216673322,
-      "crawledAt": "2026-12-03T18:00:16.624Z",
-      "id": "o6ce4o",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.9917352795600891,
-          "index": 11,
-          "word": "Lang",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9936336874961853,
-          "index": 12,
-          "word": "##C",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9810675978660583,
-          "index": 13,
-          "word": "##hai",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9882575273513794,
-          "index": 14,
-          "word": "##n",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9894119501113892,
-          "index": 15,
-          "word": "Academy",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:17:09.394Z"
-    },
-    {
-      "title": "Inside Quadrillion’s “research lab in a box”",
-      "url": "https://www.youtube.com/watch?v=oAZtaKR4Ws4",
-      "source": "OpenAI",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-02T23:49:37.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 7,
-      "confidence": 0.34608123145126507,
-      "crawledAt": "2026-12-03T18:00:19.581Z",
-      "id": "e3rnwm",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.9714258909225464,
-          "index": 2,
-          "word": "Q",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9596213102340698,
-          "index": 4,
-          "word": "##rill",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9440711736679077,
-          "index": 5,
-          "word": "##ion",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Discussion of AI research findings and academic papers.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:17:19.345Z"
-    },
-    {
-      "title": "13 Python Libraries for AI Agents, Tool Servers, Repaired JSON, Search and Evals",
-      "url": "https://ai.plainenglish.io/13-python-libraries-for-ai-agents-tool-servers-repaired-json-search-and-evals-f4ec11a28cd1?source=rss----78d064101951---4",
-      "source": "AI in Plain English",
-      "source_domain": "ai.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-02T23:31:02.000Z",
-      "metaDescription": "You Have Probably Not Tried (Each With a Catch)\nContinue reading on Artificial Intelligence in Plain English »",
-      "category": "ai-agents",
-      "difficulty": 6,
-      "confidence": 0.9475853417654412,
-      "crawledAt": "2026-12-03T18:00:07.230Z",
-      "id": "wnb2yw",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9605231285095215,
-          "index": 2,
-          "word": "Python",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8885008096694946,
-          "index": 3,
-          "word": "Libraries",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.846849799156189,
-          "index": 17,
-          "word": "##SO",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "B-ORG",
-          "score": 0.9533627033233643,
-          "index": 20,
-          "word": "Search",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.8693400025367737,
-          "index": 21,
-          "word": "and",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9317495822906494,
-          "index": 22,
-          "word": "Eva",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " You Have Probably Not Tried (Each With a Catch) You Have probably Not T tried (Each with a Catch), You Haveprobably Not Tries (EachWith a Catch). You HaveProbably Not Tied (Eachwith a Catch): You Have Perhaps Not Trying (Each Without a",
-      "language": "en",
-      "processed_at": "2026-12-03T18:17:34.746Z"
-    },
-    {
-      "title": "Our 24 favorite Michael Caine performances",
-      "url": "https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/",
-      "source": "Ars Technica",
-      "source_domain": "arstechnica.com",
-      "source_category": "news",
-      "source_priority": "medium",
-      "pubDate": "2026-12-02T21:59:12.000Z",
-      "metaDescription": "The beloved actor and two-time Oscar winner died at the age of 93.",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.26907477996259355,
-      "crawledAt": "2026-12-03T17:59:26.216Z",
-      "id": "5onntd",
-      "entities": [
-        {
-          "entity": "B-PER",
-          "score": 0.9994344115257263,
-          "index": 4,
-          "word": "Michael",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-PER",
-          "score": 0.9993348121643066,
-          "index": 5,
-          "word": "Caine",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The beloved actor and two-time Oscar winner died at the age of 93. He was a two-times Oscar winner.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:17:41.944Z"
-    },
-    {
-      "title": "Unleash your creativity with Codex",
-      "url": "https://www.youtube.com/watch?v=NXDwvNO4_HI",
-      "source": "OpenAI",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-02T20:42:54.000Z",
-      "metaDescription": "",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.9813117356588474,
-      "crawledAt": "2026-12-03T18:00:19.634Z",
-      "id": "l1uwyw",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.9053440093994141,
-          "index": 7,
-          "word": "Codex",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-12-03T18:17:59.303Z"
     }
   ],
-  "processedAt": "2026-12-17T20:36:56.679Z",
+  "processedAt": "2026-12-18T05:02:05.367Z",
   "categories": [
     "infrastructure",
-    "product-launch",
-    "creative-ai",
     "ai-agents",
+    "developer-tool",
+    "creative-ai",
     "model-release",
+    "product-launch",
     "safety-ethics",
     "industry-news",
-    "developer-tool",
     "research-paper",
     "tutorial-guide"
   ],
   "processingMethod": "ai-powered",
-  "newArticlesProcessed": 46,
-  "existingArticlesKept": 1012,
+  "newArticlesProcessed": 19,
+  "existingArticlesKept": 1042,
   "cleanupApplied": true,
-  "cleanedUpCount": 16,
+  "cleanedUpCount": 23,
   "rollingWindowDays": 15
 }
