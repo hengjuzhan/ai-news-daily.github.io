@@ -1,9 +1,264 @@
 {
-  "crawledAt": "2026-12-30T15:57:50.946Z",
+  "crawledAt": "2026-12-30T21:59:03.955Z",
   "totalSources": 70,
-  "totalArticles": 248,
+  "totalArticles": 246,
   "aiFilterUsed": true,
   "articles": [
+    {
+      "title": "I Tested Google’s Agent Substrate to See What an Idle AI Agent Costs",
+      "url": "https://levelup.gitconnected.com/i-tested-googles-agent-substrate-to-see-what-an-idle-ai-agent-costs-a14606b77c30?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:42:50.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.088Z",
+      "id": "19rw2u"
+    },
+    {
+      "title": "Jurassic Park’s Real Mistake Was the Head Count",
+      "url": "https://levelup.gitconnected.com/jurassic-parks-real-mistake-was-the-head-count-745a768314e9?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:42:09.000Z",
+      "metaDescription": "We’re building intelligence we can’t fully read, and the tests meant to keep it in check are starting to be recognized as tests.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.159Z",
+      "id": "2t7po7"
+    },
+    {
+      "title": "How to Implement Refresh Token Rotation Safely Without Locking Users Out",
+      "url": "https://levelup.gitconnected.com/refresh-token-rotation-reuse-detection-guide-72810b3b6c1c?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:40:53.000Z",
+      "metaDescription": "Rotate on every refresh, detect reuse, revoke the whole token family, and handle the races that turn rotation into random logouts.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.231Z",
+      "id": "k08wam"
+    },
+    {
+      "title": "How to Validate File Uploads in a Python Web App So They Cannot Hurt You",
+      "url": "https://levelup.gitconnected.com/validate-file-uploads-python-flask-pillow-securely-0fd2bdd8576e?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:40:34.000Z",
+      "metaDescription": "Extension checks alone fail, and this layered Flask and Pillow approach shows what actually keeps a hostile file harmless on your server.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.306Z",
+      "id": "8q6tnl"
+    },
+    {
+      "title": "How to Use Subresource Integrity to Lock Down Third-Party Scripts",
+      "url": "https://levelup.gitconnected.com/subresource-integrity-third-party-scripts-sri-guide-b0335f790bed?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:40:19.000Z",
+      "metaDescription": "One hash in one attribute makes the browser refuse a CDN file that has changed, and adding it properly is less work than most teams assume.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.382Z",
+      "id": "vejn3g"
+    },
+    {
+      "title": "How to Encrypt Database Fields with Envelope Encryption and a KMS",
+      "url": "https://levelup.gitconnected.com/encrypt-database-fields-envelope-encryption-kms-c6feb0da646c?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:40:03.000Z",
+      "metaDescription": "A fresh data key for every value, wrapped by a key that never leaves the KMS, keeps a stolen database dump useless to whoever took it.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.459Z",
+      "id": "56yn2p"
+    },
+    {
+      "title": "How to Generate Secure Random Tokens in Python, Go and JavaScript",
+      "url": "https://levelup.gitconnected.com/generate-secure-random-tokens-python-go-javascript-5752fbdd4a3d?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:39:45.000Z",
+      "metaDescription": "The correct call in each language fits on one line, and the habits around that line decide whether your reset links can be guessed.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.529Z",
+      "id": "qilvg9"
+    },
+    {
+      "title": "How to Write a Secure Dockerfile for a Python App That Passes Review",
+      "url": "https://levelup.gitconnected.com/secure-dockerfile-python-app-best-practices-b8b989fb6f58?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:39:29.000Z",
+      "metaDescription": "A short, well-ordered Dockerfile keeps secrets out of layers and root out of the container, and leaves scanners far less to flag.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.609Z",
+      "id": "njkj52"
+    },
+    {
+      "title": "How to Sanitise HTML in a React App with DOMPurify Without Breaking It",
+      "url": "https://levelup.gitconnected.com/sanitise-html-react-dompurify-dangerouslysetinnerhtml-775d19339398?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:39:15.000Z",
+      "metaDescription": "Sanitising at the right moment, with a config that matches your content, stops XSS without stripping the formatting your users expect.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.689Z",
+      "id": "qo8h4p"
+    },
+    {
+      "title": "How to Implement OAuth 2.0 PKCE in a Single-Page App and When to Move to a BFF",
+      "url": "https://levelup.gitconnected.com/oauth-pkce-single-page-app-bff-pattern-c77e19c55f50?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:38:58.000Z",
+      "metaDescription": "A working PKCE flow in plain browser JavaScript, plus the point at which RFC 10017 says your tokens should leave the browser entirely.\nContinue reading on Level Up Coding »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:35.780Z",
+      "id": "hf9pll"
+    },
+    {
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T21:07:58.000Z",
+      "metaDescription": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:12.287Z",
+      "id": "8otv6g"
+    },
+    {
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T20:12:33.000Z",
+      "metaDescription": "The administration's approach to science is even more confused than it needs to be.",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:12.365Z",
+      "id": "w52cc5"
+    },
+    {
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T19:26:23.000Z",
+      "metaDescription": "Senpex, a last-mile delivery platform across the US and Canada, built a self-serve logistics agent on Amazon Bedrock AgentCore. Dispatchers now query live operational data in plain language, often in ",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:24.874Z",
+      "id": "jbwbd6"
+    },
+    {
+      "title": "3D train, under 900 lines of code",
+      "url": "https://www.youtube.com/shorts/IjB55VGMUz0",
+      "source": "James Briggs",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-30T17:00:10.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:47.653Z",
+      "id": "ps33qo"
+    },
+    {
+      "title": "Dropbox transforms product launch process with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T16:32:47.000Z",
+      "metaDescription": "Learn how Dropbox used AWS Quick to automate product launch readiness. The Launch Readiness Content Orchestration Platform (LRCOP) replaces a 40-hour manual process of compiling release notes, FAQs, a",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:24.953Z",
+      "id": "w4io6h"
+    },
+    {
+      "title": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T16:30:52.000Z",
+      "metaDescription": "Recap of the first AWS Quick User Group meetup in India and the APAC region, held in Bengaluru on October 13, 2026. Ninety-nine attendees, most seeing agentic AI for the first time, each built a worki",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:25.050Z",
+      "id": "q5iibj"
+    },
+    {
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "source": "GitHub Blog",
+      "source_domain": "blog.github.com",
+      "source_category": "company",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T16:00:00.000Z",
+      "metaDescription": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork.\nThe post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared firs",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-30T21:58:13.590Z",
+      "id": "gwofwi"
+    },
     {
       "title": "TAI #233: Astra 6.3 and Opus 5.6 Are Changing How We Work Again",
       "url": "https://pub.towardsai.net/tai-233-astra-6-3-and-opus-5-6-are-changing-how-we-work-again-1d15874027ba?source=rss----98111c9905da---4",
@@ -16,7 +271,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:20.823Z",
+      "crawledAt": "2026-12-30T21:58:31.460Z",
       "id": "klk0tf"
     },
     {
@@ -31,7 +286,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.512Z",
+      "crawledAt": "2026-12-30T21:59:00.594Z",
       "id": "5xm8mw"
     },
     {
@@ -46,7 +301,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.370Z",
+      "crawledAt": "2026-12-30T21:58:48.682Z",
       "id": "3wm1gp"
     },
     {
@@ -61,7 +316,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.482Z",
+      "crawledAt": "2026-12-30T21:58:18.216Z",
       "id": "eu4caj"
     },
     {
@@ -76,7 +331,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.401Z",
+      "crawledAt": "2026-12-30T21:59:02.330Z",
       "id": "8mpk5p"
     },
     {
@@ -91,7 +346,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.484Z",
+      "crawledAt": "2026-12-30T21:59:02.411Z",
       "id": "zgo2vl"
     },
     {
@@ -106,7 +361,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.570Z",
+      "crawledAt": "2026-12-30T21:59:02.495Z",
       "id": "ekc7ic"
     },
     {
@@ -121,7 +376,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.652Z",
+      "crawledAt": "2026-12-30T21:59:02.577Z",
       "id": "wjkzme"
     },
     {
@@ -136,7 +391,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.527Z",
+      "crawledAt": "2026-12-30T21:58:37.180Z",
       "id": "1cta5f"
     },
     {
@@ -151,7 +406,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.058Z",
+      "crawledAt": "2026-12-30T21:58:12.427Z",
       "id": "xx086r"
     },
     {
@@ -166,7 +421,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.581Z",
+      "crawledAt": "2026-12-30T21:59:00.695Z",
       "id": "bao2nl"
     },
     {
@@ -181,7 +436,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.017Z",
+      "crawledAt": "2026-12-30T21:58:47.693Z",
       "id": "9jkqtn"
     },
     {
@@ -196,7 +451,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.798Z",
+      "crawledAt": "2026-12-30T21:58:35.870Z",
       "id": "qz5x8g"
     },
     {
@@ -211,7 +466,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.048Z",
+      "crawledAt": "2026-12-30T21:58:47.725Z",
       "id": "d5gjqc"
     },
     {
@@ -226,7 +481,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.851Z",
+      "crawledAt": "2026-12-30T21:58:35.922Z",
       "id": "pxxglh"
     },
     {
@@ -241,7 +496,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.149Z",
+      "crawledAt": "2026-12-30T21:58:12.485Z",
       "id": "htvszu"
     },
     {
@@ -256,7 +511,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.735Z",
+      "crawledAt": "2026-12-30T21:59:02.664Z",
       "id": "qu3ial"
     },
     {
@@ -271,7 +526,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.811Z",
+      "crawledAt": "2026-12-30T21:59:02.740Z",
       "id": "616mco"
     },
     {
@@ -286,7 +541,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.914Z",
+      "crawledAt": "2026-12-30T21:58:35.985Z",
       "id": "7r3t0d"
     },
     {
@@ -301,7 +556,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.560Z",
+      "crawledAt": "2026-12-30T21:58:18.324Z",
       "id": "ust54k"
     },
     {
@@ -316,7 +571,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.093Z",
+      "crawledAt": "2026-12-30T21:58:36.536Z",
       "id": "q2pn03"
     },
     {
@@ -331,7 +586,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:05.897Z",
+      "crawledAt": "2026-12-30T21:58:15.926Z",
       "id": "n59ycj"
     },
     {
@@ -346,7 +601,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.978Z",
+      "crawledAt": "2026-12-30T21:58:36.056Z",
       "id": "ribpon"
     },
     {
@@ -361,7 +616,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.572Z",
+      "crawledAt": "2026-12-30T21:58:16.899Z",
       "id": "d3alxj"
     },
     {
@@ -376,7 +631,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.653Z",
+      "crawledAt": "2026-12-30T21:58:17.015Z",
       "id": "9rlnru"
     },
     {
@@ -391,7 +646,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.734Z",
+      "crawledAt": "2026-12-30T21:58:17.135Z",
       "id": "7n1e2w"
     },
     {
@@ -406,7 +661,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:26.040Z",
+      "crawledAt": "2026-12-30T21:58:36.117Z",
       "id": "r3q74d"
     },
     {
@@ -421,7 +676,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:26.118Z",
+      "crawledAt": "2026-12-30T21:58:36.193Z",
       "id": "ty6312"
     },
     {
@@ -436,7 +691,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:26.193Z",
+      "crawledAt": "2026-12-30T21:58:36.269Z",
       "id": "qkmi3d"
     },
     {
@@ -451,7 +706,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:47.662Z",
+      "crawledAt": "2026-12-30T21:59:01.480Z",
       "id": "snyxun"
     },
     {
@@ -466,7 +721,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:26.275Z",
+      "crawledAt": "2026-12-30T21:58:36.348Z",
       "id": "hw7hq"
     },
     {
@@ -481,7 +736,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:26.351Z",
+      "crawledAt": "2026-12-30T21:58:36.420Z",
       "id": "miqe5b"
     },
     {
@@ -496,7 +751,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:26.425Z",
+      "crawledAt": "2026-12-30T21:58:36.491Z",
       "id": "haafqo"
     },
     {
@@ -511,7 +766,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.593Z",
+      "crawledAt": "2026-12-30T21:58:37.240Z",
       "id": "cu01lw"
     },
     {
@@ -526,7 +781,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.632Z",
+      "crawledAt": "2026-12-30T21:58:37.278Z",
       "id": "pf076j"
     },
     {
@@ -541,7 +796,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.674Z",
+      "crawledAt": "2026-12-30T21:58:37.317Z",
       "id": "7s0m01"
     },
     {
@@ -556,7 +811,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.708Z",
+      "crawledAt": "2026-12-30T21:58:37.349Z",
       "id": "s58qjg"
     },
     {
@@ -571,7 +826,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.764Z",
+      "crawledAt": "2026-12-30T21:58:37.404Z",
       "id": "wfdaj7"
     },
     {
@@ -586,7 +841,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.796Z",
+      "crawledAt": "2026-12-30T21:58:37.436Z",
       "id": "gjeteh"
     },
     {
@@ -601,7 +856,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.826Z",
+      "crawledAt": "2026-12-30T21:58:37.467Z",
       "id": "faagl2"
     },
     {
@@ -616,7 +871,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.863Z",
+      "crawledAt": "2026-12-30T21:58:37.503Z",
       "id": "ymazbp"
     },
     {
@@ -631,7 +886,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.939Z",
+      "crawledAt": "2026-12-30T21:58:37.578Z",
       "id": "q7g65b"
     },
     {
@@ -646,7 +901,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.238Z",
+      "crawledAt": "2026-12-30T21:58:12.542Z",
       "id": "y0ocrj"
     },
     {
@@ -661,7 +916,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.328Z",
+      "crawledAt": "2026-12-30T21:58:12.599Z",
       "id": "dvzkl4"
     },
     {
@@ -676,7 +931,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.668Z",
+      "crawledAt": "2026-12-30T21:58:18.459Z",
       "id": "n09gud"
     },
     {
@@ -691,7 +946,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.154Z",
+      "crawledAt": "2026-12-30T21:58:25.133Z",
       "id": "ufghsj"
     },
     {
@@ -706,7 +961,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.243Z",
+      "crawledAt": "2026-12-30T21:58:25.218Z",
       "id": "pmimvm"
     },
     {
@@ -721,7 +976,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.752Z",
+      "crawledAt": "2026-12-30T21:58:18.574Z",
       "id": "op5xp0"
     },
     {
@@ -736,7 +991,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:01.690Z",
+      "crawledAt": "2026-12-30T21:58:13.750Z",
       "id": "3r0p1a"
     },
     {
@@ -751,7 +1006,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:56:59.115Z",
+      "crawledAt": "2026-12-30T21:58:09.345Z",
       "id": "ftvge7"
     },
     {
@@ -766,7 +1021,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:56:59.164Z",
+      "crawledAt": "2026-12-30T21:58:09.412Z",
       "id": "7e08ex"
     },
     {
@@ -781,7 +1036,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.890Z",
+      "crawledAt": "2026-12-30T21:59:02.820Z",
       "id": "w6dsnl"
     },
     {
@@ -796,7 +1051,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.974Z",
+      "crawledAt": "2026-12-30T21:59:02.903Z",
       "id": "voqfpq"
     },
     {
@@ -811,7 +1066,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.045Z",
+      "crawledAt": "2026-12-30T21:59:02.975Z",
       "id": "1eeneu"
     },
     {
@@ -826,7 +1081,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.131Z",
+      "crawledAt": "2026-12-30T21:59:03.060Z",
       "id": "pgpo0l"
     },
     {
@@ -841,7 +1096,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.210Z",
+      "crawledAt": "2026-12-30T21:59:03.135Z",
       "id": "n536ul"
     },
     {
@@ -856,7 +1111,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.278Z",
+      "crawledAt": "2026-12-30T21:59:03.202Z",
       "id": "fzagwb"
     },
     {
@@ -871,7 +1126,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.433Z",
+      "crawledAt": "2026-12-30T21:58:12.665Z",
       "id": "v3c1pv"
     },
     {
@@ -886,7 +1141,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:10.605Z",
+      "crawledAt": "2026-12-30T21:58:21.980Z",
       "id": "890swo"
     },
     {
@@ -901,7 +1156,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.659Z",
+      "crawledAt": "2026-12-30T21:59:00.812Z",
       "id": "kjznhc"
     },
     {
@@ -916,7 +1171,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:47.736Z",
+      "crawledAt": "2026-12-30T21:59:01.552Z",
       "id": "7qfhn7"
     },
     {
@@ -931,7 +1186,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.544Z",
+      "crawledAt": "2026-12-30T21:58:12.734Z",
       "id": "oddux5"
     },
     {
@@ -946,7 +1201,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.364Z",
+      "crawledAt": "2026-12-30T21:59:03.287Z",
       "id": "68noqb"
     },
     {
@@ -961,7 +1216,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.449Z",
+      "crawledAt": "2026-12-30T21:59:03.371Z",
       "id": "7nqt67"
     },
     {
@@ -976,7 +1231,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:05.957Z",
+      "crawledAt": "2026-12-30T21:58:16.009Z",
       "id": "s4ruwv"
     },
     {
@@ -991,7 +1246,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.816Z",
+      "crawledAt": "2026-12-30T21:58:17.255Z",
       "id": "f5w4og"
     },
     {
@@ -1006,7 +1261,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.897Z",
+      "crawledAt": "2026-12-30T21:58:17.373Z",
       "id": "2kl57t"
     },
     {
@@ -1021,7 +1276,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.016Z",
+      "crawledAt": "2026-12-30T21:58:16.093Z",
       "id": "owwq8q"
     },
     {
@@ -1036,7 +1291,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.156Z",
+      "crawledAt": "2026-12-30T21:58:36.598Z",
       "id": "5b5ux"
     },
     {
@@ -1051,7 +1306,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.234Z",
+      "crawledAt": "2026-12-30T21:58:36.676Z",
       "id": "pp4gge"
     },
     {
@@ -1066,7 +1321,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.303Z",
+      "crawledAt": "2026-12-30T21:58:36.742Z",
       "id": "glotvp"
     },
     {
@@ -1081,7 +1336,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.383Z",
+      "crawledAt": "2026-12-30T21:58:36.819Z",
       "id": "rweklx"
     },
     {
@@ -1096,7 +1351,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.447Z",
+      "crawledAt": "2026-12-30T21:58:36.882Z",
       "id": "upe8mo"
     },
     {
@@ -1111,7 +1366,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.499Z",
+      "crawledAt": "2026-12-30T21:58:36.933Z",
       "id": "se0pnr"
     },
     {
@@ -1126,7 +1381,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.577Z",
+      "crawledAt": "2026-12-30T21:58:37.008Z",
       "id": "p942pk"
     },
     {
@@ -1141,7 +1396,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.109Z",
+      "crawledAt": "2026-12-30T21:58:56.564Z",
       "id": "1xu4xb"
     },
     {
@@ -1156,7 +1411,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.186Z",
+      "crawledAt": "2026-12-30T21:58:56.640Z",
       "id": "v8qjwq"
     },
     {
@@ -1171,7 +1426,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.280Z",
+      "crawledAt": "2026-12-30T21:58:56.736Z",
       "id": "hhge93"
     },
     {
@@ -1186,7 +1441,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.355Z",
+      "crawledAt": "2026-12-30T21:58:56.811Z",
       "id": "gmwidy"
     },
     {
@@ -1201,7 +1456,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.454Z",
+      "crawledAt": "2026-12-30T21:58:56.903Z",
       "id": "axtn8w"
     },
     {
@@ -1216,7 +1471,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.547Z",
+      "crawledAt": "2026-12-30T21:58:56.997Z",
       "id": "vbzl69"
     },
     {
@@ -1231,7 +1486,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.632Z",
+      "crawledAt": "2026-12-30T21:58:57.083Z",
       "id": "5iqo1x"
     },
     {
@@ -1246,7 +1501,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.718Z",
+      "crawledAt": "2026-12-30T21:58:57.167Z",
       "id": "d3lm0x"
     },
     {
@@ -1261,7 +1516,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.800Z",
+      "crawledAt": "2026-12-30T21:58:57.250Z",
       "id": "t9o302"
     },
     {
@@ -1276,7 +1531,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.895Z",
+      "crawledAt": "2026-12-30T21:58:57.346Z",
       "id": "ojul35"
     },
     {
@@ -1291,7 +1546,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:44.988Z",
+      "crawledAt": "2026-12-30T21:58:57.440Z",
       "id": "wj984y"
     },
     {
@@ -1306,7 +1561,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:45.093Z",
+      "crawledAt": "2026-12-30T21:58:57.545Z",
       "id": "s081be"
     },
     {
@@ -1321,7 +1576,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:45.190Z",
+      "crawledAt": "2026-12-30T21:58:57.653Z",
       "id": "oqjpsr"
     },
     {
@@ -1336,7 +1591,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:45.290Z",
+      "crawledAt": "2026-12-30T21:58:57.774Z",
       "id": "4cejo4"
     },
     {
@@ -1351,7 +1606,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:45.378Z",
+      "crawledAt": "2026-12-30T21:58:57.864Z",
       "id": "409unt"
     },
     {
@@ -1366,7 +1621,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:20.855Z",
+      "crawledAt": "2026-12-30T21:58:31.492Z",
       "id": "eith03"
     },
     {
@@ -1381,7 +1636,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:20.903Z",
+      "crawledAt": "2026-12-30T21:58:31.539Z",
       "id": "juy9xe"
     },
     {
@@ -1396,7 +1651,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:20.943Z",
+      "crawledAt": "2026-12-30T21:58:31.579Z",
       "id": "ozhdtr"
     },
     {
@@ -1411,7 +1666,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.627Z",
+      "crawledAt": "2026-12-30T21:58:12.787Z",
       "id": "kdaqsa"
     },
     {
@@ -1426,7 +1681,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:20.987Z",
+      "crawledAt": "2026-12-30T21:58:31.622Z",
       "id": "2l13tx"
     },
     {
@@ -1441,7 +1696,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:21.053Z",
+      "crawledAt": "2026-12-30T21:58:31.684Z",
       "id": "jeoxnx"
     },
     {
@@ -1456,7 +1711,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.698Z",
+      "crawledAt": "2026-12-30T21:58:12.835Z",
       "id": "i50112"
     },
     {
@@ -1471,7 +1726,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:21.130Z",
+      "crawledAt": "2026-12-30T21:58:31.759Z",
       "id": "zfzxvx"
     },
     {
@@ -1486,7 +1741,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.339Z",
+      "crawledAt": "2026-12-30T21:58:25.311Z",
       "id": "gv3pwr"
     },
     {
@@ -1501,7 +1756,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:21.175Z",
+      "crawledAt": "2026-12-30T21:58:31.802Z",
       "id": "1ugfrr"
     },
     {
@@ -1516,7 +1771,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.416Z",
+      "crawledAt": "2026-12-30T21:58:25.387Z",
       "id": "xoq3n5"
     },
     {
@@ -1531,7 +1786,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.769Z",
+      "crawledAt": "2026-12-30T21:58:12.882Z",
       "id": "fe2e1t"
     },
     {
@@ -1546,7 +1801,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:21.251Z",
+      "crawledAt": "2026-12-30T21:58:31.872Z",
       "id": "hltf47"
     },
     {
@@ -1561,7 +1816,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.504Z",
+      "crawledAt": "2026-12-30T21:58:25.472Z",
       "id": "64bg7o"
     },
     {
@@ -1576,7 +1831,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:21.317Z",
+      "crawledAt": "2026-12-30T21:58:31.936Z",
       "id": "lmvryx"
     },
     {
@@ -1591,7 +1846,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:56:59.228Z",
+      "crawledAt": "2026-12-30T21:58:09.504Z",
       "id": "dpbbad"
     },
     {
@@ -1606,7 +1861,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:01.840Z",
+      "crawledAt": "2026-12-30T21:58:13.892Z",
       "id": "gc9l9o"
     },
     {
@@ -1621,7 +1876,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.855Z",
+      "crawledAt": "2026-12-30T21:58:12.939Z",
       "id": "cevbbp"
     },
     {
@@ -1636,7 +1891,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.848Z",
+      "crawledAt": "2026-12-30T21:58:18.711Z",
       "id": "cdpfgf"
     },
     {
@@ -1651,7 +1906,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:03.934Z",
+      "crawledAt": "2026-12-30T21:58:12.991Z",
       "id": "yhfih0"
     },
     {
@@ -1666,7 +1921,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.021Z",
+      "crawledAt": "2026-12-30T21:58:13.048Z",
       "id": "7zycj1"
     },
     {
@@ -1681,7 +1936,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:10.681Z",
+      "crawledAt": "2026-12-30T21:58:22.054Z",
       "id": "a6zhyw"
     },
     {
@@ -1696,7 +1951,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.756Z",
+      "crawledAt": "2026-12-30T21:59:00.944Z",
       "id": "doydro"
     },
     {
@@ -1711,7 +1966,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.104Z",
+      "crawledAt": "2026-12-30T21:58:13.101Z",
       "id": "800d66"
     },
     {
@@ -1726,7 +1981,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.963Z",
+      "crawledAt": "2026-12-30T21:58:18.880Z",
       "id": "7srsde"
     },
     {
@@ -1741,7 +1996,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.530Z",
+      "crawledAt": "2026-12-30T21:59:03.450Z",
       "id": "62bcxs"
     },
     {
@@ -1756,7 +2011,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.616Z",
+      "crawledAt": "2026-12-30T21:59:03.534Z",
       "id": "1cpyvw"
     },
     {
@@ -1771,7 +2026,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.688Z",
+      "crawledAt": "2026-12-30T21:59:03.605Z",
       "id": "bz8j2n"
     },
     {
@@ -1786,7 +2041,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.068Z",
+      "crawledAt": "2026-12-30T21:58:16.167Z",
       "id": "m1x7w6"
     },
     {
@@ -1801,7 +2056,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.970Z",
+      "crawledAt": "2026-12-30T21:58:17.481Z",
       "id": "sr79vb"
     },
     {
@@ -1816,7 +2071,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.056Z",
+      "crawledAt": "2026-12-30T21:58:17.605Z",
       "id": "pu2v4y"
     },
     {
@@ -1831,7 +2086,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.130Z",
+      "crawledAt": "2026-12-30T21:58:16.255Z",
       "id": "y4zhe6"
     },
     {
@@ -1846,7 +2101,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.649Z",
+      "crawledAt": "2026-12-30T21:58:37.076Z",
       "id": "bwp0k"
     },
     {
@@ -1861,7 +2116,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:33.718Z",
+      "crawledAt": "2026-12-30T21:58:45.624Z",
       "id": "gzecqz"
     },
     {
@@ -1876,7 +2131,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:25.704Z",
+      "crawledAt": "2026-12-30T21:58:37.130Z",
       "id": "y1l8u0"
     },
     {
@@ -1891,7 +2146,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:47.829Z",
+      "crawledAt": "2026-12-30T21:59:01.636Z",
       "id": "dc7qqf"
     },
     {
@@ -1906,7 +2161,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.850Z",
+      "crawledAt": "2026-12-30T21:58:42.543Z",
       "id": "8oh6ar"
     },
     {
@@ -1921,158 +2176,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.885Z",
+      "crawledAt": "2026-12-30T21:58:42.594Z",
       "id": "sicg5g"
-    },
-    {
-      "title": "How Our Sign-in Flow Became an Attack Vector",
-      "url": "https://levelup.gitconnected.com/how-our-sign-in-flow-became-an-attack-vector-237a5a8237e7?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:05:10.000Z",
-      "metaDescription": "How an attacker drained our agent pool, exploited our infrastructure automation, and the layers of defence we introduced in response.\nContinue reading on Level Up Coding »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:23.882Z",
-      "id": "16tkdl"
-    },
-    {
-      "title": "AI Agent System Design: How to Build an Agent as a Distributed System",
-      "url": "https://levelup.gitconnected.com/ai-agent-system-design-how-to-build-an-agent-as-a-distributed-system-ec6463cc4ac0?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:04:52.000Z",
-      "metaDescription": "Now your agent can crash halfway and still finish the job, with this…\nContinue reading on Level Up Coding »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:23.942Z",
-      "id": "t82bc2"
-    },
-    {
-      "title": "How to Build a Fine-Tuning Dataset for a Small Decision Model with Qwen3–0.6B",
-      "url": "https://levelup.gitconnected.com/how-to-build-a-fine-tuning-dataset-for-a-small-decision-model-with-qwen3-0-6b-f3a9d88d8575?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:04:37.000Z",
-      "metaDescription": "How to score answer letters, measure position bias, and reduce data leakage in 890 training rows\nContinue reading on Level Up Coding »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.019Z",
-      "id": "d76xnu"
-    },
-    {
-      "title": "Crystal: A Ruby-like Go and Nim Alternative Only A Few Programmers Know",
-      "url": "https://levelup.gitconnected.com/crystal-a-ruby-like-go-and-nim-alternative-only-a-few-programmers-know-4707b922591a?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:04:21.000Z",
-      "metaDescription": "A Ruby-like, statically typed, compiled, garbage-collected language that you can use for high-level systems programming\nContinue reading on Level Up Coding »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.092Z",
-      "id": "j1hyyf"
-    },
-    {
-      "title": "Learning About GPX By Fixing a Vibe-Coded App",
-      "url": "https://levelup.gitconnected.com/learning-about-gpx-by-fixing-a-vibe-coded-app-f84aa77c8b31?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:04:02.000Z",
-      "metaDescription": "From GPS noise to an educated guess: smoothing, terrain models and cross-validation on six walks.\nContinue reading on Level Up Coding »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.157Z",
-      "id": "6kbw07"
-    },
-    {
-      "title": "Why I Ditched Python for a Native Go + Vue 3 Stack to Build an AI Platform",
-      "url": "https://levelup.gitconnected.com/why-i-ditched-python-and-docker-for-a-native-go-vue-3-stack-to-build-an-ai-platform-a6e9f9664ea4?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:03:49.000Z",
-      "metaDescription": "Still zero application code — 6 real prompts in VS Code to turn product boundaries into compile-time guardrails, fault-tolerant APIs, 14…\nContinue reading on Level Up Coding »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.244Z",
-      "id": "xw9he6"
-    },
-    {
-      "title": "Bayesian Forecasting with PyMC: A Beginner’s Guide",
-      "url": "https://levelup.gitconnected.com/bayesian-forecasting-with-pymc-a-beginners-guide-c956833d92f7?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:03:32.000Z",
-      "metaDescription": "",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.284Z",
-      "id": "valxt3"
-    },
-    {
-      "title": "I Forked an App That Turns Everything Into Obama. Now It Turns Everything Into Me.",
-      "url": "https://levelup.gitconnected.com/i-forked-an-app-that-turns-everything-into-obama-now-it-turns-everything-into-me-c9fe19406df1?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:03:16.000Z",
-      "metaDescription": "My Crappy Rust Program Sorts Through About 237 Million Trades to Finally Create My Face Out of Your Cat’s Face\nContinue reading on Level Up Coding »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.357Z",
-      "id": "rucyhn"
-    },
-    {
-      "title": "10 Websites That Feel Illegal to Know : Free AI Tools That Need No Account",
-      "url": "https://levelup.gitconnected.com/10-websites-that-feel-illegal-to-know-part-7-free-ai-tools-that-need-no-account-210e350d9300?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:02:59.000Z",
-      "metaDescription": "Six AI models on one page with no login. Speech to text that never leaves your computer. A drawing tool that fixes your scribbles. Free…\nContinue reading on Level Up Coding »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.440Z",
-      "id": "lv1t2a"
-    },
-    {
-      "title": "Why attention divides by √d",
-      "url": "https://levelup.gitconnected.com/why-attention-divides-by-d-297fa7b66746?source=rss----5517fd7b58a6---4",
-      "source": "Level Up Coding",
-      "source_domain": "levelup.gitconnected.com",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T06:02:43.000Z",
-      "metaDescription": "",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:24.469Z",
-      "id": "14n9va"
     },
     {
       "title": "What AI Doom Actually Means — Connor Leahy",
@@ -2086,7 +2191,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.918Z",
+      "crawledAt": "2026-12-30T21:58:42.640Z",
       "id": "dvljtq"
     },
     {
@@ -2101,7 +2206,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.955Z",
+      "crawledAt": "2026-12-30T21:58:42.692Z",
       "id": "43dpxy"
     },
     {
@@ -2116,7 +2221,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.994Z",
+      "crawledAt": "2026-12-30T21:58:42.747Z",
       "id": "j5hjlr"
     },
     {
@@ -2131,7 +2236,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:31.028Z",
+      "crawledAt": "2026-12-30T21:58:42.794Z",
       "id": "36nb00"
     },
     {
@@ -2146,7 +2251,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:11.329Z",
+      "crawledAt": "2026-12-30T21:58:24.056Z",
       "id": "h1454d"
     },
     {
@@ -2161,7 +2266,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.406Z",
+      "crawledAt": "2026-12-30T21:58:48.717Z",
       "id": "iqg946"
     },
     {
@@ -2176,7 +2281,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:31.069Z",
+      "crawledAt": "2026-12-30T21:58:42.849Z",
       "id": "lnjfsc"
     },
     {
@@ -2191,7 +2296,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.053Z",
+      "crawledAt": "2026-12-30T21:58:19.007Z",
       "id": "3pp2pz"
     },
     {
@@ -2206,7 +2311,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.777Z",
+      "crawledAt": "2026-12-30T21:59:03.694Z",
       "id": "or9lpu"
     },
     {
@@ -2221,7 +2326,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.864Z",
+      "crawledAt": "2026-12-30T21:59:03.779Z",
       "id": "8o5q1y"
     },
     {
@@ -2236,7 +2341,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:31.110Z",
+      "crawledAt": "2026-12-30T21:58:42.907Z",
       "id": "5svu18"
     },
     {
@@ -2251,7 +2356,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.198Z",
+      "crawledAt": "2026-12-30T21:58:16.352Z",
       "id": "do2bas"
     },
     {
@@ -2266,7 +2371,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.271Z",
+      "crawledAt": "2026-12-30T21:58:16.461Z",
       "id": "adaq8u"
     },
     {
@@ -2281,7 +2386,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:31.146Z",
+      "crawledAt": "2026-12-30T21:58:42.957Z",
       "id": "ie1ku2"
     },
     {
@@ -2296,7 +2401,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:31.188Z",
+      "crawledAt": "2026-12-30T21:58:43.019Z",
       "id": "pc0aik"
     },
     {
@@ -2311,7 +2416,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.819Z",
+      "crawledAt": "2026-12-30T21:59:01.036Z",
       "id": "avtx5h"
     },
     {
@@ -2326,7 +2431,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:50.943Z",
+      "crawledAt": "2026-12-30T21:59:03.854Z",
       "id": "kfwumg"
     },
     {
@@ -2341,7 +2446,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.132Z",
+      "crawledAt": "2026-12-30T21:58:19.121Z",
       "id": "9vwo56"
     },
     {
@@ -2356,7 +2461,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.332Z",
+      "crawledAt": "2026-12-30T21:58:16.547Z",
       "id": "d5h40s"
     },
     {
@@ -2371,7 +2476,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.406Z",
+      "crawledAt": "2026-12-30T21:58:16.657Z",
       "id": "4mh4rn"
     },
     {
@@ -2386,7 +2491,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.475Z",
+      "crawledAt": "2026-12-30T21:58:42.010Z",
       "id": "x25ewg"
     },
     {
@@ -2401,7 +2506,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.515Z",
+      "crawledAt": "2026-12-30T21:58:42.074Z",
       "id": "mkbd1w"
     },
     {
@@ -2416,7 +2521,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:47.928Z",
+      "crawledAt": "2026-12-30T21:59:01.734Z",
       "id": "7ostnf"
     },
     {
@@ -2431,7 +2536,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.220Z",
+      "crawledAt": "2026-12-30T21:58:19.248Z",
       "id": "4bs50z"
     },
     {
@@ -2446,7 +2551,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.191Z",
+      "crawledAt": "2026-12-30T21:58:13.160Z",
       "id": "653o7x"
     },
     {
@@ -2461,7 +2566,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.135Z",
+      "crawledAt": "2026-12-30T21:58:17.720Z",
       "id": "iovsnr"
     },
     {
@@ -2476,7 +2581,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.435Z",
+      "crawledAt": "2026-12-30T21:58:48.746Z",
       "id": "qn3ml9"
     },
     {
@@ -2491,7 +2596,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.553Z",
+      "crawledAt": "2026-12-30T21:58:42.128Z",
       "id": "fzf9vh"
     },
     {
@@ -2506,7 +2611,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.292Z",
+      "crawledAt": "2026-12-30T21:58:13.225Z",
       "id": "u8afmc"
     },
     {
@@ -2521,7 +2626,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.271Z",
+      "crawledAt": "2026-12-30T21:58:44.651Z",
       "id": "bdanrh"
     },
     {
@@ -2536,7 +2641,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.589Z",
+      "crawledAt": "2026-12-30T21:58:42.178Z",
       "id": "md3cud"
     },
     {
@@ -2551,7 +2656,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.373Z",
+      "crawledAt": "2026-12-30T21:58:13.278Z",
       "id": "z3hq6w"
     },
     {
@@ -2566,7 +2671,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.300Z",
+      "crawledAt": "2026-12-30T21:58:19.366Z",
       "id": "vb8ou3"
     },
     {
@@ -2581,7 +2686,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.460Z",
+      "crawledAt": "2026-12-30T21:58:13.334Z",
       "id": "doiep1"
     },
     {
@@ -2596,7 +2701,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:10.760Z",
+      "crawledAt": "2026-12-30T21:58:22.131Z",
       "id": "pscxll"
     },
     {
@@ -2611,7 +2716,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.891Z",
+      "crawledAt": "2026-12-30T21:59:01.112Z",
       "id": "xnac4a"
     },
     {
@@ -2626,7 +2731,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.556Z",
+      "crawledAt": "2026-12-30T21:58:13.394Z",
       "id": "8xmufy"
     },
     {
@@ -2641,7 +2746,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.400Z",
+      "crawledAt": "2026-12-30T21:58:19.513Z",
       "id": "kughze"
     },
     {
@@ -2656,7 +2761,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:06.475Z",
+      "crawledAt": "2026-12-30T21:58:16.755Z",
       "id": "6ig0qx"
     },
     {
@@ -2671,7 +2776,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.220Z",
+      "crawledAt": "2026-12-30T21:58:17.842Z",
       "id": "u9nj58"
     },
     {
@@ -2686,7 +2791,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.587Z",
+      "crawledAt": "2026-12-30T21:58:25.554Z",
       "id": "6j7dq0"
     },
     {
@@ -2701,7 +2806,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.012Z",
+      "crawledAt": "2026-12-30T21:59:01.813Z",
       "id": "duq6mj"
     },
     {
@@ -2716,38 +2821,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.676Z",
+      "crawledAt": "2026-12-30T21:58:25.639Z",
       "id": "5u51vc"
-    },
-    {
-      "title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "source": "Ars Technica",
-      "source_domain": "arstechnica.com",
-      "source_category": "news",
-      "source_priority": "medium",
-      "pubDate": "2026-12-23T23:10:59.000Z",
-      "metaDescription": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.640Z",
-      "id": "x1zwmz"
-    },
-    {
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/",
-      "source": "AWS Machine Learning",
-      "source_domain": "aws.amazon.com",
-      "source_category": "cloud",
-      "source_priority": "medium",
-      "pubDate": "2026-12-23T21:52:19.000Z",
-      "metaDescription": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your cal",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.767Z",
-      "id": "kreggx"
     },
     {
       "title": "vLLM Quick Start",
@@ -2761,23 +2836,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:10.835Z",
+      "crawledAt": "2026-12-30T21:58:22.204Z",
       "id": "wac3jm"
-    },
-    {
-      "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "url": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "source": "Ars Technica",
-      "source_domain": "arstechnica.com",
-      "source_category": "news",
-      "source_priority": "medium",
-      "pubDate": "2026-12-23T21:00:50.000Z",
-      "metaDescription": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:04.722Z",
-      "id": "lpf7vf"
     },
     {
       "title": "Holiday Fireplace with dots",
@@ -2791,7 +2851,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.299Z",
+      "crawledAt": "2026-12-30T21:58:44.688Z",
       "id": "8jpgus"
     },
     {
@@ -2806,7 +2866,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.338Z",
+      "crawledAt": "2026-12-30T21:58:44.743Z",
       "id": "5aq8a6"
     },
     {
@@ -2821,7 +2881,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.976Z",
+      "crawledAt": "2026-12-30T21:58:46.081Z",
       "id": "4ss6m6"
     },
     {
@@ -2836,38 +2896,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:35.092Z",
+      "crawledAt": "2026-12-30T21:58:48.020Z",
       "id": "jazhx3"
-    },
-    {
-      "title": "The problem with crop-based jet fuel",
-      "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "source": "MIT Technology Review",
-      "source_domain": "technologyreview.com",
-      "source_category": "news",
-      "source_priority": "high",
-      "pubDate": "2026-12-23T17:00:00.000Z",
-      "metaDescription": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?  That’s the promise of some sustainable aviation fuels, or SAFs, ",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:07.300Z",
-      "id": "iafvmx"
-    },
-    {
-      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-      "source": "AWS Machine Learning",
-      "source_domain": "aws.amazon.com",
-      "source_category": "cloud",
-      "source_priority": "medium",
-      "pubDate": "2026-12-23T16:21:50.000Z",
-      "metaDescription": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:13.853Z",
-      "id": "2bwn9t"
     },
     {
       "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
@@ -2881,7 +2911,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.982Z",
+      "crawledAt": "2026-12-30T21:59:01.200Z",
       "id": "w8ta6p"
     },
     {
@@ -2896,7 +2926,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.485Z",
+      "crawledAt": "2026-12-30T21:58:19.635Z",
       "id": "nibew0"
     },
     {
@@ -2911,7 +2941,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:10.896Z",
+      "crawledAt": "2026-12-30T21:58:22.262Z",
       "id": "yignpu"
     },
     {
@@ -2926,7 +2956,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.042Z",
+      "crawledAt": "2026-12-30T21:59:01.258Z",
       "id": "uy63sl"
     },
     {
@@ -2941,7 +2971,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.572Z",
+      "crawledAt": "2026-12-30T21:58:19.764Z",
       "id": "vgh2hg"
     },
     {
@@ -2956,7 +2986,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:10.971Z",
+      "crawledAt": "2026-12-30T21:58:22.335Z",
       "id": "lzrlhl"
     },
     {
@@ -2971,7 +3001,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.370Z",
+      "crawledAt": "2026-12-30T21:58:44.787Z",
       "id": "ki0qde"
     },
     {
@@ -2986,7 +3016,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:33.750Z",
+      "crawledAt": "2026-12-30T21:58:45.668Z",
       "id": "mw45cr"
     },
     {
@@ -3001,7 +3031,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.415Z",
+      "crawledAt": "2026-12-30T21:58:44.853Z",
       "id": "gygrj3"
     },
     {
@@ -3016,7 +3046,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.449Z",
+      "crawledAt": "2026-12-30T21:58:44.902Z",
       "id": "c93wcd"
     },
     {
@@ -3031,7 +3061,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.481Z",
+      "crawledAt": "2026-12-30T21:58:44.946Z",
       "id": "magvi5"
     },
     {
@@ -3046,7 +3076,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.121Z",
+      "crawledAt": "2026-12-30T21:59:01.335Z",
       "id": "7lt203"
     },
     {
@@ -3061,7 +3091,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:33.008Z",
+      "crawledAt": "2026-12-30T21:58:46.125Z",
       "id": "uzha6k"
     },
     {
@@ -3076,7 +3106,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:30.622Z",
+      "crawledAt": "2026-12-30T21:58:42.225Z",
       "id": "40ftxd"
     },
     {
@@ -3091,7 +3121,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:49.194Z",
+      "crawledAt": "2026-12-30T21:59:01.407Z",
       "id": "6udgkb"
     },
     {
@@ -3106,7 +3136,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:41.048Z",
+      "crawledAt": "2026-12-30T21:58:52.090Z",
       "id": "5hfdzc"
     },
     {
@@ -3121,7 +3151,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.670Z",
+      "crawledAt": "2026-12-30T21:58:19.911Z",
       "id": "g061yl"
     },
     {
@@ -3136,7 +3166,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:11.044Z",
+      "crawledAt": "2026-12-30T21:58:22.406Z",
       "id": "is4bto"
     },
     {
@@ -3151,7 +3181,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.773Z",
+      "crawledAt": "2026-12-30T21:58:20.064Z",
       "id": "w7x21m"
     },
     {
@@ -3166,7 +3196,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.085Z",
+      "crawledAt": "2026-12-30T21:59:01.884Z",
       "id": "ccwkv0"
     },
     {
@@ -3181,7 +3211,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.519Z",
+      "crawledAt": "2026-12-30T21:58:45.000Z",
       "id": "wynna5"
     },
     {
@@ -3196,7 +3226,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:41.138Z",
+      "crawledAt": "2026-12-30T21:58:52.177Z",
       "id": "7zm0qr"
     },
     {
@@ -3211,7 +3241,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.559Z",
+      "crawledAt": "2026-12-30T21:58:45.046Z",
       "id": "b7ux58"
     },
     {
@@ -3226,7 +3256,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:41.229Z",
+      "crawledAt": "2026-12-30T21:58:52.278Z",
       "id": "9l57yu"
     },
     {
@@ -3241,7 +3271,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.471Z",
+      "crawledAt": "2026-12-30T21:58:48.781Z",
       "id": "bpil5x"
     },
     {
@@ -3256,7 +3286,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.586Z",
+      "crawledAt": "2026-12-30T21:58:45.085Z",
       "id": "lconwt"
     },
     {
@@ -3271,7 +3301,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.857Z",
+      "crawledAt": "2026-12-30T21:58:20.190Z",
       "id": "byf0fe"
     },
     {
@@ -3286,7 +3316,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:11.109Z",
+      "crawledAt": "2026-12-30T21:58:22.469Z",
       "id": "qswua8"
     },
     {
@@ -3301,7 +3331,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.175Z",
+      "crawledAt": "2026-12-30T21:59:01.977Z",
       "id": "q89hjr"
     },
     {
@@ -3316,7 +3346,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:08.948Z",
+      "crawledAt": "2026-12-30T21:58:20.325Z",
       "id": "ahigke"
     },
     {
@@ -3331,7 +3361,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:29.994Z",
+      "crawledAt": "2026-12-30T21:58:40.862Z",
       "id": "fpka3s"
     },
     {
@@ -3346,7 +3376,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.505Z",
+      "crawledAt": "2026-12-30T21:58:48.814Z",
       "id": "i2km0b"
     },
     {
@@ -3361,7 +3391,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:11.209Z",
+      "crawledAt": "2026-12-30T21:58:22.569Z",
       "id": "ku2kw"
     },
     {
@@ -3376,7 +3406,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:09.032Z",
+      "crawledAt": "2026-12-30T21:58:20.448Z",
       "id": "7ng4o"
     },
     {
@@ -3391,7 +3421,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:09.127Z",
+      "crawledAt": "2026-12-30T21:58:20.590Z",
       "id": "pxlgob"
     },
     {
@@ -3406,7 +3436,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:33.038Z",
+      "crawledAt": "2026-12-30T21:58:46.167Z",
       "id": "nvrs7q"
     },
     {
@@ -3421,7 +3451,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.537Z",
+      "crawledAt": "2026-12-30T21:58:48.845Z",
       "id": "645sk3"
     },
     {
@@ -3436,7 +3466,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:41.306Z",
+      "crawledAt": "2026-12-30T21:58:52.355Z",
       "id": "warfba"
     },
     {
@@ -3451,7 +3481,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:09.206Z",
+      "crawledAt": "2026-12-30T21:58:20.705Z",
       "id": "9mtim3"
     },
     {
@@ -3466,7 +3496,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:48.257Z",
+      "crawledAt": "2026-12-30T21:59:02.059Z",
       "id": "okex9v"
     },
     {
@@ -3481,7 +3511,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:41.906Z",
+      "crawledAt": "2026-12-30T21:58:52.895Z",
       "id": "vsdwlo"
     },
     {
@@ -3496,7 +3526,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:41.407Z",
+      "crawledAt": "2026-12-30T21:58:52.452Z",
       "id": "b0uoij"
     },
     {
@@ -3511,7 +3541,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:11.283Z",
+      "crawledAt": "2026-12-30T21:58:22.642Z",
       "id": "ar1nk"
     },
     {
@@ -3526,7 +3556,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:33.337Z",
+      "crawledAt": "2026-12-30T21:58:44.098Z",
       "id": "t948a3"
     },
     {
@@ -3541,7 +3571,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.625Z",
+      "crawledAt": "2026-12-30T21:58:45.137Z",
       "id": "9rvgt5"
     },
     {
@@ -3556,7 +3586,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:33.071Z",
+      "crawledAt": "2026-12-30T21:58:46.210Z",
       "id": "yerd3i"
     },
     {
@@ -3571,7 +3601,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:33.109Z",
+      "crawledAt": "2026-12-30T21:58:46.252Z",
       "id": "pkgakj"
     },
     {
@@ -3586,7 +3616,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.662Z",
+      "crawledAt": "2026-12-30T21:58:45.189Z",
       "id": "1ejmn7"
     },
     {
@@ -3601,7 +3631,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.081Z",
+      "crawledAt": "2026-12-30T21:58:47.761Z",
       "id": "xvd83f"
     },
     {
@@ -3616,7 +3646,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:42.014Z",
+      "crawledAt": "2026-12-30T21:58:52.987Z",
       "id": "mehg7y"
     },
     {
@@ -3631,7 +3661,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:42.118Z",
+      "crawledAt": "2026-12-30T21:58:53.088Z",
       "id": "h9y434"
     },
     {
@@ -3646,7 +3676,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:42.218Z",
+      "crawledAt": "2026-12-30T21:58:53.184Z",
       "id": "kc2pxq"
     },
     {
@@ -3661,68 +3691,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-30T15:57:29.644Z",
+      "crawledAt": "2026-12-30T21:58:41.547Z",
       "id": "rhtten"
-    },
-    {
-      "title": "Edit stems & extend tracks | How to with Lyria 4",
-      "url": "https://www.youtube.com/watch?v=a22ukUDFHgY",
-      "source": "DeepMind",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-16T18:15:50.000Z",
-      "metaDescription": "",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:32.698Z",
-      "id": "7ry778"
-    },
-    {
-      "title": "Gemini Titanium: Google's New Cybersecurity Model",
-      "url": "https://www.youtube.com/shorts/osv6ZWx_vd0",
-      "source": "Prompt Engineering",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-16T17:56:44.000Z",
-      "metaDescription": "",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:36.572Z",
-      "id": "dyzxm6"
-    },
-    {
-      "title": "raven-1: A Model for Evaluating Agent Trajectories",
-      "url": "https://www.youtube.com/watch?v=65RiSOu0ZX0",
-      "source": "LangChain",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-16T17:35:06.000Z",
-      "metaDescription": "",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:33.146Z",
-      "id": "4roa5o"
-    },
-    {
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "source": "GitHub Copilot",
-      "source_domain": "blog.github.com",
-      "source_category": "developer",
-      "source_priority": "high",
-      "pubDate": "2026-12-16T17:31:44.000Z",
-      "metaDescription": "This step-by-step guide will help you make and improve the skills you use every day.\nThe post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog.",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-30T15:57:41.499Z",
-      "id": "okr6ww"
     }
   ]
 }
