@@ -1,9 +1,579 @@
 {
-  "crawledAt": "2026-12-31T05:55:01.029Z",
+  "crawledAt": "2026-12-31T16:13:58.284Z",
   "totalSources": 70,
-  "totalArticles": 180,
+  "totalArticles": 228,
   "aiFilterUsed": true,
   "articles": [
+    {
+      "title": "Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T15:38:20.000Z",
+      "metaDescription": "Samsung Account's SRE team runs a multiagent AIOps system on Amazon Bedrock AgentCore to help operate a service used by about 2.1 billion people. In this second post, see how the system is used day to",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:30.820Z",
+      "id": "n2q81y"
+    },
+    {
+      "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T15:38:00.000Z",
+      "metaDescription": "The Samsung Account SRE team built an agentic AIOps system on Amazon Bedrock AgentCore to operate a service used by 2.1 billion people. Part 1 covers the multiagent architecture and the foundations fo",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:30.897Z",
+      "id": "ej6q52"
+    },
+    {
+      "title": "How to Integrate Local LLMs With Ollama and Python",
+      "url": "https://realpython.com/ollama-python/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "Integrating local large language models (LLMs) into your Python projects using Ollama is a great strategy for improving privacy, reducing costs, and building offline-capable AI-powered apps.\nOllama is",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:56.697Z",
+      "id": "e6jvev"
+    },
+    {
+      "title": "When Do You Use an Ellipsis in Python?",
+      "url": "https://realpython.com/python-ellipsis/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "In English writing, you can use the ellipsis to indicate that you’re leaving something out.\nEssentially, you use three dots (...) to replace the content.\nBut the ellipsis doesn’t only exist in prose—y",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:56.753Z",
+      "id": "sod7d9"
+    },
+    {
+      "title": "Create and Modify PDF Files in Python",
+      "url": "https://realpython.com/creating-modifying-pdf/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "You can create and modify PDF files in Python with two libraries that complement each other. pypdf reads existing PDFs and lets you extract text, split, merge, rotate, crop, encrypt, and decrypt them.",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:56.807Z",
+      "id": "iggomu"
+    },
+    {
+      "title": "Python's __all__: Packages, Modules, and Wildcard Imports",
+      "url": "https://realpython.com/python-all-attribute/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "Python has something called wildcard imports, which look like from module import *. This type of import allows you to quickly get all the objects from a module into your namespace. However, using this",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:56.861Z",
+      "id": "987kjr"
+    },
+    {
+      "title": "Bypassing the GIL for Parallel Processing in Python",
+      "url": "https://realpython.com/python-parallel-processing/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "Unlocking Python’s true potential in terms of speed through shared-memory parallelism has traditionally been limited and challenging to achieve. That’s because the global interpreter lock (GIL) doesn’",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:56.909Z",
+      "id": "jvr4l"
+    },
+    {
+      "title": "Efficient String Concatenation in Python",
+      "url": "https://realpython.com/python-string-concatenation/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "Python string concatenation is a fundamental operation that combines multiple strings into a single string. In Python, you can concatenate strings using the + operator or the += operator for appending",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:56.960Z",
+      "id": "i0fkt2"
+    },
+    {
+      "title": "Model-View-Controller in Python Web Apps: Explained With Lego",
+      "url": "https://realpython.com/lego-model-view-controller-python/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "If you’re curious about web development, then you’ve likely encountered the abbreviation MVC, which stands for Model-View-Controller. You may know that it’s a common design pattern that’s fundamental ",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.015Z",
+      "id": "fih4qf"
+    },
+    {
+      "title": "Enhance Your Flask Web Project With a Database",
+      "url": "https://realpython.com/flask-database/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "Adding a database to your Flask project comes with many advantages.\nBy connecting a database, you’ll be able to store user information, monitor user interactions, and maintain dynamic site content.\nIn",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.063Z",
+      "id": "7uqx0g"
+    },
+    {
+      "title": "How to Use Type Hints for Multiple Return Types in Python",
+      "url": "https://realpython.com/python-type-hints-multiple-types/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "In Python, type hinting is an optional yet useful feature to make your code easier to read, reason about, and debug. With type hints, you let other developers know the expected data types for variable",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.115Z",
+      "id": "r9snue"
+    },
+    {
+      "title": "Python Packages: Five Real Python Favorites",
+      "url": "https://realpython.com/python-packages/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T14:00:00.000Z",
+      "metaDescription": "Python has a vast ecosystem of packages, modules, and libraries that you can use to create your application. Some of these packages and modules are included with your Python installation and are colle",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.161Z",
+      "id": "m8gfui"
+    },
+    {
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T13:00:55.000Z",
+      "metaDescription": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:21.541Z",
+      "id": "2j60qf"
+    },
+    {
+      "title": "The Agentic Design Patterns That Survived 2026 in Production",
+      "url": "https://machinelearningmastery.com/the-agentic-design-patterns-that-survived-2026-in-production/",
+      "source": "Machine Learning Mastery",
+      "source_domain": "machinelearningmastery.com",
+      "source_category": "tutorial",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T13:00:00.000Z",
+      "metaDescription": "The tool menu is all the model knows about each function, so each definition deserves the same care as an API reference.",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:27.337Z",
+      "id": "ospsvu"
+    },
+    {
+      "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
+      "url": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
+      "source": "KDnuggets",
+      "source_domain": "kdnuggets.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T13:00:00.000Z",
+      "metaDescription": "Here are the 10 articles you read the most this year, plus 10 more that came close.",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:55.459Z",
+      "id": "a7or5g"
+    },
+    {
+      "title": "Antigravity Awesome Skills: 860+ Agentic Skills for AI Coding Assistants",
+      "url": "https://ai.plainenglish.io/antigravity-awesome-skills-860-agentic-skills-for-ai-coding-assistants-b526c5a64efd?source=rss----78d064101951---4",
+      "source": "AI in Plain English",
+      "source_domain": "ai.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T12:32:07.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:38.093Z",
+      "id": "kaqm1q"
+    },
+    {
+      "title": "7 of 8 AI agents picked 37",
+      "url": "https://www.youtube.com/shorts/i07vJu4jpgI",
+      "source": "James Briggs",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T12:30:08.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:48.362Z",
+      "id": "e9n97w"
+    },
+    {
+      "title": "Top 5 Mistakes to Avoid in Your AI Career",
+      "url": "https://ai.plainenglish.io/top-5-mistakes-to-avoid-in-your-ai-career-e74000d71b29?source=rss----78d064101951---4",
+      "source": "AI in Plain English",
+      "source_domain": "ai.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T12:20:13.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:38.118Z",
+      "id": "e6ebwi"
+    },
+    {
+      "title": "Top 10 Most Downloaded Open-Weight Model Repositories of 2026",
+      "url": "https://www.analyticsvidhya.com/blog/2026/12/top-open-weight-model-repositories-2026/",
+      "source": "Analytics Vidhya",
+      "source_domain": "analyticsvidhya.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T12:15:38.000Z",
+      "metaDescription": "If three people package the same model for three different runtimes, which one gets the download? On Hugging Face, each repository gets its own counter. That explains why you’ll see a familiar name se",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.758Z",
+      "id": "f6tare"
+    },
+    {
+      "title": "The best cars Ars Technica drove in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T12:00:03.000Z",
+      "metaDescription": "Here are the vehicles that pushed our buttons this year—in a good way.",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:21.581Z",
+      "id": "zi9vor"
+    },
+    {
+      "title": "Train a 291M Science LLM From Scratch on a Laptop and $30 of GPUs",
+      "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+      "source": "Towards Data Science",
+      "source_domain": "towardsdatascience.com",
+      "source_category": "tutorial",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T12:00:00.000Z",
+      "metaDescription": "Every run started with a written prediction: pretraining landed on target at 0.864 bits per byte, while SFT and RL taught format but no new knowledge.\nThe post Train a 291M Science LLM From Scratch on",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:25.172Z",
+      "id": "8y3l9x"
+    },
+    {
+      "title": "Quiz: Python's __all__: Packages, Modules, and Wildcard Imports",
+      "url": "https://realpython.com/quizzes/python-all-attribute/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T12:00:00.000Z",
+      "metaDescription": "In this quiz, you’ll test your understanding of\nPython’s __all__: Packages, Modules, and Wildcard Imports.\nBy working through this quiz, you’ll revisit how wildcard imports work, what role the __all__",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.226Z",
+      "id": "yi0ftq"
+    },
+    {
+      "title": "Quiz: How to Use Type Hints for Multiple Return Types in Python",
+      "url": "https://realpython.com/quizzes/python-type-hints-multiple-types/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T12:00:00.000Z",
+      "metaDescription": "In this quiz, you’ll test your understanding of\nHow to Use Type Hints for Multiple Return Types in Python.\nBy working through this quiz, you’ll revisit how to annotate a function that returns one\nvalu",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.281Z",
+      "id": "n97g4z"
+    },
+    {
+      "title": "Quiz: Python 3.14: Template Strings",
+      "url": "https://realpython.com/quizzes/python-t-strings/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T12:00:00.000Z",
+      "metaDescription": "Evaluate your grasp of Python’s t-strings, which provide a structured and secure way to handle string templates.\n[ Improve Your Python With 🐍 Python Tricks 💌 – Get a short & sweet Python Trick deliv",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.331Z",
+      "id": "w8q9kf"
+    },
+    {
+      "title": "Quiz: Python Inner Functions",
+      "url": "https://realpython.com/quizzes/python-inner-functions-video/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T12:00:00.000Z",
+      "metaDescription": "In this quiz, you’ll test your understanding of\nPython Inner Functions.\nBy working through this quiz, you’ll revisit how inner functions access their enclosing\nscope, when to use them as encapsulated ",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.381Z",
+      "id": "81uu6x"
+    },
+    {
+      "title": "Part 11: Build a RAG chatbot with LangGraph, MCP and Streamlit",
+      "url": "https://python.plainenglish.io/part-11-build-a-rag-chatbot-with-langgraph-mcp-and-streamlit-with-docker-and-langsmith-fe1611d48a4f?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T11:46:03.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:38.422Z",
+      "id": "a0gtvd"
+    },
+    {
+      "title": "7 Best Web Scraping Proxies in 2027: Real Cost per GB",
+      "url": "https://python.plainenglish.io/7-best-web-scraping-proxies-in-2027-real-cost-per-gb-c7f39e33dc14?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T11:45:34.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:38.451Z",
+      "id": "8c47h"
+    },
+    {
+      "title": "What the rise of Forward Deployment Engineers tells us about the future of AI careers",
+      "url": "https://python.plainenglish.io/what-the-rise-of-forward-deployment-engineers-tells-us-about-the-future-of-ai-careers-a990198b3bd6?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T11:45:07.000Z",
+      "metaDescription": "Continue reading on Python in Plain English »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:38.484Z",
+      "id": "91b2vm"
+    },
+    {
+      "title": "The AI Engineer's Vocabulary: 120+ Terms Explained in Simple English",
+      "url": "https://python.plainenglish.io/the-ai-engineers-vocabulary-120-terms-explained-in-simple-english-fc591b8fedd6?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T11:44:56.000Z",
+      "metaDescription": "AI Engineering Glossary: 120+ Essential AI and LLM Terms Explained\nContinue reading on Python in Plain English »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:38.525Z",
+      "id": "qvp92s"
+    },
+    {
+      "title": "12 GitHub Repos I’d Use to Build AI Agents in 2027 Instead of Starting From Scratch",
+      "url": "https://python.plainenglish.io/12-github-repos-id-use-to-build-ai-agents-in-2027-instead-of-starting-from-scratch-c275cc497843?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T11:44:43.000Z",
+      "metaDescription": "From agent orchestration and memory to browser automation and tool calling, these open-source projects can save you hours of coding…\nContinue reading on Python in Plain English »",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:38.579Z",
+      "id": "ioll8i"
+    },
+    {
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "source": "Wired AI",
+      "source_domain": "wired.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T11:00:00.000Z",
+      "metaDescription": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:24.134Z",
+      "id": "uiv4qp"
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "source": "Wired AI",
+      "source_domain": "wired.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T10:30:00.000Z",
+      "metaDescription": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your rights are as a patient.",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:24.192Z",
+      "id": "4kyaa4"
+    },
+    {
+      "title": "What Anthropic Slipped Onto Your Computer",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "source": "Two Minute Papers",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T10:15:08.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.904Z",
+      "id": "5kmdeg"
+    },
+    {
+      "title": "How Copenhagen charts a path forward for clean shipping",
+      "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "source": "MIT Technology Review",
+      "source_domain": "technologyreview.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T10:00:00.000Z",
+      "metaDescription": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scan",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:24.586Z",
+      "id": "gd3lvl"
+    },
+    {
+      "title": "My Python Setup for 2027: Tools I Actually Use",
+      "url": "https://python.plainenglish.io/my-python-setup-for-2027-tools-i-actually-use-36e559f2ee7d?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T08:48:37.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:38.607Z",
+      "id": "341x9o"
+    },
+    {
+      "title": "Wrong Reasoning Beat Right Reasoning — Subbarao Kambhampati",
+      "url": "https://www.youtube.com/shorts/o7fdin8w5jw",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T07:31:49.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.287Z",
+      "id": "2l591y"
+    },
+    {
+      "title": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
+      "url": "https://www.youtube.com/shorts/9J_u7Z03zeo",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T07:28:13.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.314Z",
+      "id": "k0q6rt"
+    },
+    {
+      "title": "The Busy Beaver Problem: Why Maths Never Runs Out — Tom Zahavy",
+      "url": "https://www.youtube.com/shorts/qaJI9B_rcsg",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-31T06:45:21.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.343Z",
+      "id": "who2on"
+    },
     {
       "title": "Claude Code and Remotion: Why Not Have My AI Assistant Build This?",
       "url": "https://ai.plainenglish.io/claude-code-and-remotion-why-not-have-my-ai-assistant-build-this-bc832462695c?source=rss----78d064101951---4",
@@ -16,7 +586,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.003Z",
+      "crawledAt": "2026-12-31T16:13:38.147Z",
       "id": "2vdojm"
     },
     {
@@ -31,7 +601,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.028Z",
+      "crawledAt": "2026-12-31T16:13:38.174Z",
       "id": "ulcwpi"
     },
     {
@@ -46,7 +616,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.082Z",
+      "crawledAt": "2026-12-31T16:13:38.227Z",
       "id": "dag0fl"
     },
     {
@@ -61,7 +631,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.108Z",
+      "crawledAt": "2026-12-31T16:13:38.255Z",
       "id": "bupqm1"
     },
     {
@@ -76,7 +646,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.135Z",
+      "crawledAt": "2026-12-31T16:13:38.284Z",
       "id": "crhc4h"
     },
     {
@@ -91,7 +661,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.181Z",
+      "crawledAt": "2026-12-31T16:13:38.331Z",
       "id": "r43p7j"
     },
     {
@@ -106,7 +676,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.209Z",
+      "crawledAt": "2026-12-31T16:13:38.361Z",
       "id": "xez9or"
     },
     {
@@ -121,38 +691,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.233Z",
+      "crawledAt": "2026-12-31T16:13:38.387Z",
       "id": "6njt3"
-    },
-    {
-      "title": "Genomics Data Science: A Complete Guide to Variant Analysis and Cancer Genomics Workflow",
-      "url": "https://ai.plainenglish.io/genomics-data-science-a-complete-guide-to-variant-analysis-and-cancer-genomics-workflow-ba779edb5c87?source=rss----78d064101951---4",
-      "source": "AI in Plain English",
-      "source_domain": "ai.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-31T02:25:36.000Z",
-      "metaDescription": "The rapid evolution of Next-Generation Sequencing (NGS) has transformed biological research, enabling scientists to decode entire genomes…\nContinue reading on Artificial Intelligence in Plain English ",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.282Z",
-      "id": "5i0st9"
-    },
-    {
-      "title": "One Structure, Two Wins for AI and Accessibility",
-      "url": "https://ai.plainenglish.io/one-structure-two-wins-for-ai-and-accessibility-869aa2e75dc6?source=rss----78d064101951---4",
-      "source": "AI in Plain English",
-      "source_domain": "ai.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-31T02:24:56.000Z",
-      "metaDescription": "",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.305Z",
-      "id": "1izoc5"
     },
     {
       "title": "Part 10: Beyond hard-coded tools: build an MCP agent with LangGraph",
@@ -166,7 +706,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.341Z",
+      "crawledAt": "2026-12-31T16:13:38.636Z",
       "id": "qt7f7t"
     },
     {
@@ -181,7 +721,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.375Z",
+      "crawledAt": "2026-12-31T16:13:38.672Z",
       "id": "y3sex4"
     },
     {
@@ -196,7 +736,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.399Z",
+      "crawledAt": "2026-12-31T16:13:38.697Z",
       "id": "i5pe4k"
     },
     {
@@ -211,98 +751,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.423Z",
+      "crawledAt": "2026-12-31T16:13:38.723Z",
       "id": "u0u6kt"
     },
     {
-      "title": "MVAA: Testing Mitral Valve Segmentation Across Three Modalities",
-      "url": "https://python.plainenglish.io/mvaa-testing-mitral-valve-segmentation-across-three-modalities-efe4080dcc33?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-31T01:04:37.000Z",
+      "title": "How Hard Is It to Build a Coding Agent?",
+      "url": "https://www.youtube.com/shorts/y6wa-ctJAzM",
+      "source": "LangChain",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-30T23:37:06.000Z",
       "metaDescription": "",
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.450Z",
-      "id": "8f2u5h"
-    },
-    {
-      "title": "Fix “FATAL: sorry, too many clients already” in PostgreSQL with PgBouncer",
-      "url": "https://python.plainenglish.io/fix-fatal-sorry-too-many-clients-already-in-postgresql-with-pgbouncer-e616d1c9bb3d?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-31T01:04:27.000Z",
-      "metaDescription": "Your app works well on your laptop. It works well in testing. Then traffic goes up and the logs fill with this:\nContinue reading on Python in Plain English »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.502Z",
-      "id": "hgiig5"
-    },
-    {
-      "title": "Day #17 of Learning Python For Data Science and Machine Learning",
-      "url": "https://python.plainenglish.io/day-17-of-learning-python-for-data-science-and-machine-learning-2f9437b2fad4?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-31T01:04:03.000Z",
-      "metaDescription": "There is a good chance we’ve been using Object-Oriented Programming in Python without even realising it.\nContinue reading on Python in Plain English »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.543Z",
-      "id": "megn7b"
-    },
-    {
-      "title": "10 Free Apps That Are Better Than You’d Expect",
-      "url": "https://python.plainenglish.io/10-free-apps-that-are-better-than-youd-expect-8a4460fffa31?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-31T01:03:52.000Z",
-      "metaDescription": "10 surprisingly powerful free applications that can replace paid software, simplify everyday tasks, and give your PC capabilities you…\nContinue reading on Python in Plain English »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.587Z",
-      "id": "cwlhb5"
-    },
-    {
-      "title": "Concurrency in Python: Threading vs. AsyncIO Under the Hood",
-      "url": "https://python.plainenglish.io/concurrency-in-python-threading-vs-asyncio-under-the-hood-d31402266ec1?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-31T01:03:40.000Z",
-      "metaDescription": "",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.614Z",
-      "id": "e5natp"
-    },
-    {
-      "title": "10 Open-Source Tools for Running AI Locally on Your Computer",
-      "url": "https://python.plainenglish.io/10-open-source-tools-for-running-ai-locally-on-your-computer-49dcee2ea649?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-12-31T01:03:29.000Z",
-      "metaDescription": "Explore tools that let you run, experiment with, and build your own AI assistants without depending on online APIs.\nContinue reading on Python in Plain English »",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.656Z",
-      "id": "x3f8l2"
+      "crawledAt": "2026-12-31T16:13:45.751Z",
+      "id": "5enq0q"
     },
     {
       "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
@@ -316,8 +781,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:36.720Z",
+      "crawledAt": "2026-12-31T16:13:30.972Z",
       "id": "1uujcn"
+    },
+    {
+      "title": "Preview iOS apps in Codex Cloud",
+      "url": "https://www.youtube.com/watch?v=jL8TOX4IxLQ",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-30T22:48:47.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.487Z",
+      "id": "pqq5h9"
     },
     {
       "title": "I Tested Google’s Agent Substrate to See What an Idle AI Agent Costs",
@@ -331,7 +811,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.687Z",
+      "crawledAt": "2026-12-31T16:13:38.754Z",
       "id": "19rw2u"
     },
     {
@@ -346,7 +826,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.732Z",
+      "crawledAt": "2026-12-31T16:13:38.800Z",
       "id": "2t7po7"
     },
     {
@@ -361,7 +841,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.777Z",
+      "crawledAt": "2026-12-31T16:13:38.849Z",
       "id": "k08wam"
     },
     {
@@ -376,7 +856,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.825Z",
+      "crawledAt": "2026-12-31T16:13:38.898Z",
       "id": "8q6tnl"
     },
     {
@@ -391,7 +871,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.873Z",
+      "crawledAt": "2026-12-31T16:13:38.947Z",
       "id": "vejn3g"
     },
     {
@@ -406,7 +886,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.921Z",
+      "crawledAt": "2026-12-31T16:13:38.997Z",
       "id": "56yn2p"
     },
     {
@@ -421,7 +901,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:44.967Z",
+      "crawledAt": "2026-12-31T16:13:39.044Z",
       "id": "qilvg9"
     },
     {
@@ -436,7 +916,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.018Z",
+      "crawledAt": "2026-12-31T16:13:39.097Z",
       "id": "njkj52"
     },
     {
@@ -451,7 +931,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.071Z",
+      "crawledAt": "2026-12-31T16:13:39.150Z",
       "id": "qo8h4p"
     },
     {
@@ -466,7 +946,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.129Z",
+      "crawledAt": "2026-12-31T16:13:39.208Z",
       "id": "hf9pll"
     },
     {
@@ -481,7 +961,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.464Z",
+      "crawledAt": "2026-12-31T16:13:21.621Z",
       "id": "8otv6g"
     },
     {
@@ -496,7 +976,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.504Z",
+      "crawledAt": "2026-12-31T16:13:21.658Z",
       "id": "w52cc5"
     },
     {
@@ -511,8 +991,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:36.773Z",
+      "crawledAt": "2026-12-31T16:13:31.047Z",
       "id": "jbwbd6"
+    },
+    {
+      "title": "3D train, under 900 lines of code",
+      "url": "https://www.youtube.com/shorts/IjB55VGMUz0",
+      "source": "James Briggs",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-30T17:00:10.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:48.387Z",
+      "id": "ps33qo"
     },
     {
       "title": "Dropbox transforms product launch process with AWS Quick",
@@ -526,7 +1021,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:36.824Z",
+      "crawledAt": "2026-12-31T16:13:31.120Z",
       "id": "w4io6h"
     },
     {
@@ -541,7 +1036,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:36.884Z",
+      "crawledAt": "2026-12-31T16:13:31.204Z",
       "id": "q5iibj"
     },
     {
@@ -556,7 +1051,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:30.266Z",
+      "crawledAt": "2026-12-31T16:13:22.354Z",
       "id": "gwofwi"
     },
     {
@@ -571,7 +1066,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:40.923Z",
+      "crawledAt": "2026-12-31T16:13:34.577Z",
       "id": "klk0tf"
     },
     {
@@ -586,8 +1081,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.326Z",
+      "crawledAt": "2026-12-31T16:13:55.508Z",
       "id": "5xm8mw"
+    },
+    {
+      "title": "TinyASR vs Whisper vs Parakeet: 32MB CPU Beats 2GB GPU",
+      "url": "https://www.youtube.com/watch?v=r9tQdoU5Frk",
+      "source": "Prompt Engineering",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-30T14:15:06.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:47.589Z",
+      "id": "3wm1gp"
     },
     {
       "title": "LLM-Written Prolog Knowledge Bases Beat RAG, 0.968 F1 to 0.861",
@@ -601,68 +1111,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.036Z",
+      "crawledAt": "2026-12-31T16:13:25.231Z",
       "id": "eu4caj"
-    },
-    {
-      "title": "NumPy's max and maximum: Find Extreme Values in Arrays",
-      "url": "https://realpython.com/numpy-max-maximum/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-30T14:00:00.000Z",
-      "metaDescription": "NumPy’s max() function efficiently finds maximum values within an array, making it a key tool for data analysis in Python. This tutorial guides you through using max() and maximum(), handling missing ",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.499Z",
-      "id": "8mpk5p"
-    },
-    {
-      "title": "Python's reduce: From Functional to Pythonic Style",
-      "url": "https://realpython.com/python-reduce-function/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-30T14:00:00.000Z",
-      "metaDescription": "Python’s reduce() is a function that implements a mathematical technique called folding or reduction. reduce() is useful when you need to apply a function to an iterable and reduce it to a single cumu",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.551Z",
-      "id": "zgo2vl"
-    },
-    {
-      "title": "Learn IP Address Concepts With Python's ipaddress Module",
-      "url": "https://realpython.com/python-ipaddress-module/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-30T14:00:00.000Z",
-      "metaDescription": "Python’s ipaddress module is an underappreciated gem from the Python standard library. You don’t have to be a full-blown network engineer to have been exposed to IP addresses in the wild. IP addresses",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.604Z",
-      "id": "ekc7ic"
-    },
-    {
-      "title": "Python's assert: Debug and Test Your Code Like a Pro",
-      "url": "https://realpython.com/python-assert-statement/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-30T14:00:00.000Z",
-      "metaDescription": "Python’s assert statement allows you to write sanity checks in your code. These checks are known as assertions, and you can use them to test if certain assumptions remain true while you’re developing ",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.656Z",
-      "id": "wjkzme"
     },
     {
       "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
@@ -676,7 +1126,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.544Z",
+      "crawledAt": "2026-12-31T16:13:21.695Z",
       "id": "xx086r"
     },
     {
@@ -691,8 +1141,38 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.370Z",
+      "crawledAt": "2026-12-31T16:13:55.553Z",
       "id": "bao2nl"
+    },
+    {
+      "title": "Giving Opus 5.6 and Astra 6.3 Free-Rein",
+      "url": "https://www.youtube.com/watch?v=dF_GXp7iuMA",
+      "source": "James Briggs",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-30T12:30:30.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:48.415Z",
+      "id": "9jkqtn"
+    },
+    {
+      "title": "My AI agent takes the cursor",
+      "url": "https://www.youtube.com/shorts/4XperZ3KDUo",
+      "source": "James Briggs",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-30T12:30:14.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:48.439Z",
+      "id": "d5gjqc"
     },
     {
       "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
@@ -706,23 +1186,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.580Z",
+      "crawledAt": "2026-12-31T16:13:21.734Z",
       "id": "htvszu"
-    },
-    {
-      "title": "Quiz: Why Is It Important to Close Files in Python?",
-      "url": "https://realpython.com/quizzes/why-close-file-python/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-30T12:00:00.000Z",
-      "metaDescription": "In this quiz, you’ll test your understanding of\nWhy Is It Important to Close Files in Python?\nBy working through this quiz, you’ll revisit how the operating system tracks open files\nwith file descript",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.708Z",
-      "id": "qu3ial"
     },
     {
       "title": "Quiz: Python Bytes",
@@ -736,8 +1201,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.756Z",
+      "crawledAt": "2026-12-31T16:13:57.431Z",
       "id": "616mco"
+    },
+    {
+      "title": "Quiz: Why Is It Important to Close Files in Python?",
+      "url": "https://realpython.com/quizzes/why-close-file-python/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-30T12:00:00.000Z",
+      "metaDescription": "In this quiz, you’ll test your understanding of\nWhy Is It Important to Close Files in Python?\nBy working through this quiz, you’ll revisit how the operating system tracks open files\nwith file descript",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:57.485Z",
+      "id": "qu3ial"
     },
     {
       "title": "Affine Transformations and Homography, Explained",
@@ -751,7 +1231,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.084Z",
+      "crawledAt": "2026-12-31T16:13:25.279Z",
       "id": "ust54k"
     },
     {
@@ -766,7 +1246,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.161Z",
+      "crawledAt": "2026-12-31T16:13:39.241Z",
       "id": "q2pn03"
     },
     {
@@ -781,7 +1261,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.027Z",
+      "crawledAt": "2026-12-31T16:13:24.232Z",
       "id": "n59ycj"
     },
     {
@@ -796,7 +1276,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.455Z",
+      "crawledAt": "2026-12-31T16:13:24.637Z",
       "id": "d3alxj"
     },
     {
@@ -811,7 +1291,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.504Z",
+      "crawledAt": "2026-12-31T16:13:24.688Z",
       "id": "9rlnru"
     },
     {
@@ -826,7 +1306,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.556Z",
+      "crawledAt": "2026-12-31T16:13:24.742Z",
       "id": "7n1e2w"
     },
     {
@@ -841,7 +1321,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.558Z",
+      "crawledAt": "2026-12-31T16:13:57.803Z",
       "id": "snyxun"
     },
     {
@@ -856,7 +1336,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.616Z",
+      "crawledAt": "2026-12-31T16:13:21.771Z",
       "id": "y0ocrj"
     },
     {
@@ -871,7 +1351,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.652Z",
+      "crawledAt": "2026-12-31T16:13:21.809Z",
       "id": "dvzkl4"
     },
     {
@@ -886,7 +1366,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.140Z",
+      "crawledAt": "2026-12-31T16:13:25.336Z",
       "id": "n09gud"
     },
     {
@@ -901,7 +1381,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:36.938Z",
+      "crawledAt": "2026-12-31T16:13:31.280Z",
       "id": "ufghsj"
     },
     {
@@ -916,7 +1396,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:36.993Z",
+      "crawledAt": "2026-12-31T16:13:31.357Z",
       "id": "pmimvm"
     },
     {
@@ -931,7 +1411,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.188Z",
+      "crawledAt": "2026-12-31T16:13:25.385Z",
       "id": "op5xp0"
     },
     {
@@ -946,7 +1426,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:30.333Z",
+      "crawledAt": "2026-12-31T16:13:22.419Z",
       "id": "3r0p1a"
     },
     {
@@ -961,7 +1441,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:27.586Z",
+      "crawledAt": "2026-12-31T16:13:19.605Z",
       "id": "ftvge7"
     },
     {
@@ -976,98 +1456,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:27.617Z",
+      "crawledAt": "2026-12-31T16:13:19.637Z",
       "id": "7e08ex"
-    },
-    {
-      "title": "Build Physical Projects With Python on the Raspberry Pi",
-      "url": "https://realpython.com/python-raspberry-pi/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-29T14:00:00.000Z",
-      "metaDescription": "The Raspberry Pi is one of the leading physical computing boards on the market. From hobbyists building DIY projects to students learning to program for the first time, people use the Raspberry Pi eve",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.805Z",
-      "id": "w6dsnl"
-    },
-    {
-      "title": "The Python Standard REPL: Try Out Code and Ideas Quickly",
-      "url": "https://realpython.com/python-repl/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-29T14:00:00.000Z",
-      "metaDescription": "The Python standard REPL (Read-Eval-Print Loop) lets you run code interactively, test ideas, and get instant feedback. You start it by running the python command, which opens an interactive shell incl",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.858Z",
-      "id": "voqfpq"
-    },
-    {
-      "title": "Python's Assignment Operator: Write Robust Assignments",
-      "url": "https://realpython.com/python-assignment-operator/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-29T14:00:00.000Z",
-      "metaDescription": "Python’s assignment operators allow you to define assignment statements. This type of statement lets you create, initialize, and update variables throughout your code. Variables are a fundamental corn",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.902Z",
-      "id": "1eeneu"
-    },
-    {
-      "title": "How to Split a String in Python",
-      "url": "https://realpython.com/python-split-string/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-29T14:00:00.000Z",
-      "metaDescription": "Python’s .split() method lets you divide a string into a list of substrings based on a specified delimiter. By default, .split() separates at whitespace, including spaces, tabs, and newlines. You can ",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:59.956Z",
-      "id": "pgpo0l"
-    },
-    {
-      "title": "Python's doctest: Document and Test Your Code at Once",
-      "url": "https://realpython.com/python-doctest/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-29T14:00:00.000Z",
-      "metaDescription": "Are you interested in writing usage examples for your code that work as documentation and test cases simultaneously? If your answer is yes, then Python’s doctest module is for you. This module provide",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.004Z",
-      "id": "n536ul"
-    },
-    {
-      "title": "Hands-On Linear Programming: Optimization With Python",
-      "url": "https://realpython.com/linear-programming-python/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-29T14:00:00.000Z",
-      "metaDescription": "Linear programming is a set of techniques used in mathematical programming, sometimes called mathematical optimization, to solve systems of linear equations and inequalities while maximizing or minimi",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.048Z",
-      "id": "fzagwb"
     },
     {
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -1081,7 +1471,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.694Z",
+      "crawledAt": "2026-12-31T16:13:21.853Z",
       "id": "v3c1pv"
     },
     {
@@ -1096,7 +1486,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.237Z",
+      "crawledAt": "2026-12-31T16:13:27.412Z",
       "id": "890swo"
     },
     {
@@ -1111,7 +1501,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.418Z",
+      "crawledAt": "2026-12-31T16:13:55.603Z",
       "id": "kjznhc"
     },
     {
@@ -1126,7 +1516,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.604Z",
+      "crawledAt": "2026-12-31T16:13:57.851Z",
       "id": "7qfhn7"
     },
     {
@@ -1141,7 +1531,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.737Z",
+      "crawledAt": "2026-12-31T16:13:21.898Z",
       "id": "oddux5"
     },
     {
@@ -1156,7 +1546,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.102Z",
+      "crawledAt": "2026-12-31T16:13:57.540Z",
       "id": "68noqb"
     },
     {
@@ -1171,7 +1561,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.155Z",
+      "crawledAt": "2026-12-31T16:13:57.594Z",
       "id": "7nqt67"
     },
     {
@@ -1186,7 +1576,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.064Z",
+      "crawledAt": "2026-12-31T16:13:24.270Z",
       "id": "s4ruwv"
     },
     {
@@ -1201,7 +1591,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.607Z",
+      "crawledAt": "2026-12-31T16:13:24.795Z",
       "id": "f5w4og"
     },
     {
@@ -1216,7 +1606,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.657Z",
+      "crawledAt": "2026-12-31T16:13:24.847Z",
       "id": "2kl57t"
     },
     {
@@ -1231,7 +1621,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.100Z",
+      "crawledAt": "2026-12-31T16:13:24.309Z",
       "id": "owwq8q"
     },
     {
@@ -1246,7 +1636,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.203Z",
+      "crawledAt": "2026-12-31T16:13:39.284Z",
       "id": "5b5ux"
     },
     {
@@ -1261,7 +1651,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.256Z",
+      "crawledAt": "2026-12-31T16:13:39.335Z",
       "id": "pp4gge"
     },
     {
@@ -1276,7 +1666,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.302Z",
+      "crawledAt": "2026-12-31T16:13:39.380Z",
       "id": "glotvp"
     },
     {
@@ -1291,7 +1681,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.352Z",
+      "crawledAt": "2026-12-31T16:13:39.429Z",
       "id": "rweklx"
     },
     {
@@ -1306,7 +1696,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.392Z",
+      "crawledAt": "2026-12-31T16:13:39.471Z",
       "id": "upe8mo"
     },
     {
@@ -1321,7 +1711,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.425Z",
+      "crawledAt": "2026-12-31T16:13:39.506Z",
       "id": "se0pnr"
     },
     {
@@ -1336,7 +1726,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.473Z",
+      "crawledAt": "2026-12-31T16:13:39.555Z",
       "id": "p942pk"
     },
     {
@@ -1351,7 +1741,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:40.946Z",
+      "crawledAt": "2026-12-31T16:13:34.602Z",
       "id": "eith03"
     },
     {
@@ -1366,7 +1756,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:40.978Z",
+      "crawledAt": "2026-12-31T16:13:34.635Z",
       "id": "juy9xe"
     },
     {
@@ -1381,7 +1771,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:41.006Z",
+      "crawledAt": "2026-12-31T16:13:34.664Z",
       "id": "ozhdtr"
     },
     {
@@ -1396,7 +1786,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.773Z",
+      "crawledAt": "2026-12-31T16:13:21.934Z",
       "id": "kdaqsa"
     },
     {
@@ -1411,7 +1801,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:41.034Z",
+      "crawledAt": "2026-12-31T16:13:34.694Z",
       "id": "2l13tx"
     },
     {
@@ -1426,7 +1816,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:41.075Z",
+      "crawledAt": "2026-12-31T16:13:34.737Z",
       "id": "jeoxnx"
     },
     {
@@ -1441,7 +1831,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.805Z",
+      "crawledAt": "2026-12-31T16:13:21.967Z",
       "id": "i50112"
     },
     {
@@ -1456,7 +1846,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:41.123Z",
+      "crawledAt": "2026-12-31T16:13:34.785Z",
       "id": "zfzxvx"
     },
     {
@@ -1471,7 +1861,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:37.051Z",
+      "crawledAt": "2026-12-31T16:13:31.439Z",
       "id": "gv3pwr"
     },
     {
@@ -1486,7 +1876,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:41.151Z",
+      "crawledAt": "2026-12-31T16:13:34.816Z",
       "id": "1ugfrr"
     },
     {
@@ -1501,7 +1891,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:37.100Z",
+      "crawledAt": "2026-12-31T16:13:31.506Z",
       "id": "xoq3n5"
     },
     {
@@ -1516,7 +1906,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.837Z",
+      "crawledAt": "2026-12-31T16:13:22.000Z",
       "id": "fe2e1t"
     },
     {
@@ -1531,7 +1921,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:41.196Z",
+      "crawledAt": "2026-12-31T16:13:34.863Z",
       "id": "hltf47"
     },
     {
@@ -1546,7 +1936,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:37.153Z",
+      "crawledAt": "2026-12-31T16:13:31.583Z",
       "id": "64bg7o"
     },
     {
@@ -1561,7 +1951,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:41.237Z",
+      "crawledAt": "2026-12-31T16:13:34.906Z",
       "id": "lmvryx"
     },
     {
@@ -1576,7 +1966,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:27.657Z",
+      "crawledAt": "2026-12-31T16:13:19.678Z",
       "id": "dpbbad"
     },
     {
@@ -1591,7 +1981,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:30.392Z",
+      "crawledAt": "2026-12-31T16:13:22.479Z",
       "id": "gc9l9o"
     },
     {
@@ -1606,7 +1996,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.873Z",
+      "crawledAt": "2026-12-31T16:13:22.038Z",
       "id": "cevbbp"
     },
     {
@@ -1621,7 +2011,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.245Z",
+      "crawledAt": "2026-12-31T16:13:25.443Z",
       "id": "cdpfgf"
     },
     {
@@ -1636,7 +2026,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.907Z",
+      "crawledAt": "2026-12-31T16:13:22.074Z",
       "id": "yhfih0"
     },
     {
@@ -1651,7 +2041,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.944Z",
+      "crawledAt": "2026-12-31T16:13:22.112Z",
       "id": "7zycj1"
     },
     {
@@ -1666,7 +2056,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.285Z",
+      "crawledAt": "2026-12-31T16:13:27.477Z",
       "id": "a6zhyw"
     },
     {
@@ -1681,7 +2071,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.473Z",
+      "crawledAt": "2026-12-31T16:13:55.659Z",
       "id": "doydro"
     },
     {
@@ -1696,7 +2086,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:29.978Z",
+      "crawledAt": "2026-12-31T16:13:22.148Z",
       "id": "800d66"
     },
     {
@@ -1711,23 +2101,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.315Z",
+      "crawledAt": "2026-12-31T16:13:25.512Z",
       "id": "7srsde"
-    },
-    {
-      "title": "Quiz: Python Development in Visual Studio Code",
-      "url": "https://realpython.com/quizzes/python-development-visual-studio-code/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-28T12:00:00.000Z",
-      "metaDescription": "In this quiz, you’ll test your understanding of\nPython Development in Visual Studio Code.\nBy working through this quiz, you’ll revisit how to set up VS Code for Python,\nhow workspace settings work, an",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.206Z",
-      "id": "62bcxs"
     },
     {
       "title": "Quiz: Full Stack Python: Why JavaScript Is Worth Learning",
@@ -1741,23 +2116,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.260Z",
+      "crawledAt": "2026-12-31T16:13:57.648Z",
       "id": "1cpyvw"
     },
     {
-      "title": "Quiz: Python Keywords: An Introduction",
-      "url": "https://realpython.com/quizzes/python-keywords/",
+      "title": "Quiz: Python Development in Visual Studio Code",
+      "url": "https://realpython.com/quizzes/python-development-visual-studio-code/",
       "source": "Real Python",
       "source_domain": "realpython.com",
       "source_category": "tutorial",
       "source_priority": "medium",
       "pubDate": "2026-12-28T12:00:00.000Z",
-      "metaDescription": "In this quiz, you’ll test your understanding of Python Keywords.\nPython keywords are reserved words with specific functions and restrictions in the language. These keywords are always available in Pyt",
+      "metaDescription": "In this quiz, you’ll test your understanding of\nPython Development in Visual Studio Code.\nBy working through this quiz, you’ll revisit how to set up VS Code for Python,\nhow workspace settings work, an",
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.306Z",
-      "id": "bz8j2n"
+      "crawledAt": "2026-12-31T16:13:57.700Z",
+      "id": "62bcxs"
     },
     {
       "title": "Math Drama Is Officially the Sexiest Drama",
@@ -1771,7 +2146,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.133Z",
+      "crawledAt": "2026-12-31T16:13:24.345Z",
       "id": "m1x7w6"
     },
     {
@@ -1786,7 +2161,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.703Z",
+      "crawledAt": "2026-12-31T16:13:24.895Z",
       "id": "sr79vb"
     },
     {
@@ -1801,7 +2176,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.755Z",
+      "crawledAt": "2026-12-31T16:13:24.948Z",
       "id": "pu2v4y"
     },
     {
@@ -1816,7 +2191,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.171Z",
+      "crawledAt": "2026-12-31T16:13:24.386Z",
       "id": "y4zhe6"
     },
     {
@@ -1831,8 +2206,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.516Z",
+      "crawledAt": "2026-12-31T16:13:39.599Z",
       "id": "bwp0k"
+    },
+    {
+      "title": "Traditional X-Mas Stream",
+      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "source": "Yannic Kilcher",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-28T07:37:41.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:46.007Z",
+      "id": "gzecqz"
     },
     {
       "title": "I benchmarked 8 Ollama and MLX settings on my M4 Pro.",
@@ -1846,7 +2236,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:45.551Z",
+      "crawledAt": "2026-12-31T16:13:39.636Z",
       "id": "y1l8u0"
     },
     {
@@ -1861,8 +2251,143 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.658Z",
+      "crawledAt": "2026-12-31T16:13:57.906Z",
       "id": "dc7qqf"
+    },
+    {
+      "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+      "url": "https://www.youtube.com/shorts/c_40MUJu67Q",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-28T06:36:18.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.369Z",
+      "id": "8oh6ar"
+    },
+    {
+      "title": "A 10% Chance of Killing Your Kids — Connor Leahy",
+      "url": "https://www.youtube.com/shorts/gOinftthJkY",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-28T06:34:58.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.396Z",
+      "id": "sicg5g"
+    },
+    {
+      "title": "What AI Doom Actually Means — Connor Leahy",
+      "url": "https://www.youtube.com/shorts/0WsA0ODti3U",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-28T00:33:38.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.421Z",
+      "id": "dvljtq"
+    },
+    {
+      "title": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
+      "url": "https://www.youtube.com/shorts/d8Et7J76Llw",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-28T00:33:19.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.448Z",
+      "id": "43dpxy"
+    },
+    {
+      "title": "We Built MLP-Mixer Almost as a Joke — Alexander Kolesnikov",
+      "url": "https://www.youtube.com/shorts/aP4l6bhUwDA",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-28T00:33:01.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.476Z",
+      "id": "j5hjlr"
+    },
+    {
+      "title": "A Thousand Times Faster Than Us — Connor Leahy",
+      "url": "https://www.youtube.com/shorts/MbayLavyK9k",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-28T00:32:38.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.501Z",
+      "id": "36nb00"
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind",
+      "source_domain": "deepmind.google",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-27T14:50:31.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:29.203Z",
+      "id": "h1454d"
+    },
+    {
+      "title": "Blood - OpenCode’s NEW Programming Language for AI Agents",
+      "url": "https://www.youtube.com/watch?v=rWNlhVv4S3c",
+      "source": "Prompt Engineering",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-27T14:15:07.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:47.616Z",
+      "id": "iqg946"
+    },
+    {
+      "title": "Why Superintelligence Won't Keep Us Around — Connor Leahy",
+      "url": "https://www.youtube.com/shorts/khu_OA3xfX0",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-27T12:56:07.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.530Z",
+      "id": "lnjfsc"
     },
     {
       "title": "Prompt Injection Detectors in Practice: Testing Three Models on a Support Inbox",
@@ -1876,38 +2401,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.369Z",
+      "crawledAt": "2026-12-31T16:13:25.566Z",
       "id": "3pp2pz"
-    },
-    {
-      "title": "Quiz: Emacs: The Best Python Editor?",
-      "url": "https://realpython.com/quizzes/emacs-the-best-python-editor/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-27T12:00:00.000Z",
-      "metaDescription": "In this quiz, you’ll test your understanding of\nEmacs: The Best Python Editor?.\nBy working through this quiz, you’ll revisit how Emacs organizes frames, windows, and\nbuffers, how the initialization fi",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.362Z",
-      "id": "or9lpu"
-    },
-    {
-      "title": "Quiz: SimPy: Simulating Real-World Processes With Python",
-      "url": "https://realpython.com/quizzes/simpy-simulating-with-python/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-27T12:00:00.000Z",
-      "metaDescription": "In this quiz, you’ll test your understanding of\nSimPy: Simulating Real-World Processes With Python.\nBy working through this quiz, you’ll revisit how simulations model systems, agents, and\nprocesses, h",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.415Z",
-      "id": "8o5q1y"
     },
     {
       "title": "Vibe Printing Is the Future of Manufacturing",
@@ -1921,7 +2416,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.213Z",
+      "crawledAt": "2026-12-31T16:13:24.431Z",
       "id": "do2bas"
     },
     {
@@ -1936,7 +2431,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.258Z",
+      "crawledAt": "2026-12-31T16:13:24.480Z",
       "id": "adaq8u"
     },
     {
@@ -1951,23 +2446,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.512Z",
+      "crawledAt": "2026-12-31T16:13:55.701Z",
       "id": "avtx5h"
-    },
-    {
-      "title": "Quiz: 13 Project Ideas for Intermediate Python Developers",
-      "url": "https://realpython.com/quizzes/intermediate-python-project-ideas/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-26T12:00:00.000Z",
-      "metaDescription": "In this quiz, you’ll test your understanding of\n13 Project Ideas for Intermediate Python Developers.\nBy working through this quiz, you’ll revisit why building projects helps you grow,\nhow web, desktop",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.463Z",
-      "id": "kfwumg"
     },
     {
       "title": "Teaching Claude My Dashboard Style With One Reusable Skill",
@@ -1981,7 +2461,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.416Z",
+      "crawledAt": "2026-12-31T16:13:25.615Z",
       "id": "9vwo56"
     },
     {
@@ -1996,23 +2476,38 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.295Z",
+      "crawledAt": "2026-12-31T16:13:24.520Z",
       "id": "d5h40s"
     },
     {
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
-      "source": "Wired AI",
-      "source_domain": "wired.com",
-      "source_category": "news",
+      "title": "This is what AI should be doing",
+      "url": "https://www.youtube.com/shorts/i7cGwjQCk64",
+      "source": "Two Minute Papers",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
       "source_priority": "high",
-      "pubDate": "2026-12-26T10:00:00.000Z",
-      "metaDescription": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. Fair warning: It may get more annoying.",
+      "pubDate": "2026-12-26T09:19:22.000Z",
+      "metaDescription": "",
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.343Z",
-      "id": "4mh4rn"
+      "crawledAt": "2026-12-31T16:13:43.927Z",
+      "id": "x25ewg"
+    },
+    {
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "url": "https://www.youtube.com/shorts/gizPI5W0L4g",
+      "source": "Two Minute Papers",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-26T07:06:07.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.956Z",
+      "id": "mkbd1w"
     },
     {
       "title": "Claude Opus 5.6 and Sonnet 5.6: Same Price, Much Better Eyes",
@@ -2026,7 +2521,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.720Z",
+      "crawledAt": "2026-12-31T16:13:57.968Z",
       "id": "7ostnf"
     },
     {
@@ -2041,7 +2536,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.470Z",
+      "crawledAt": "2026-12-31T16:13:25.669Z",
       "id": "4bs50z"
     },
     {
@@ -2056,7 +2551,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:30.015Z",
+      "crawledAt": "2026-12-31T16:13:22.185Z",
       "id": "653o7x"
     },
     {
@@ -2071,8 +2566,38 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.803Z",
+      "crawledAt": "2026-12-31T16:13:24.998Z",
       "id": "iovsnr"
+    },
+    {
+      "title": "Ontology vs Knowledge Graph Explained",
+      "url": "https://www.youtube.com/shorts/cTz7CE_gXl8",
+      "source": "Prompt Engineering",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-25T06:09:00.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:47.639Z",
+      "id": "qn3ml9"
+    },
+    {
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "url": "https://www.youtube.com/shorts/0m_ksWy_J9c",
+      "source": "Two Minute Papers",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-24T19:59:42.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:43.984Z",
+      "id": "fzf9vh"
     },
     {
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -2086,23 +2611,38 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:30.058Z",
+      "crawledAt": "2026-12-31T16:13:22.229Z",
       "id": "u8afmc"
     },
     {
-      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "source": "Ars Technica",
-      "source_domain": "arstechnica.com",
-      "source_category": "news",
-      "source_priority": "medium",
-      "pubDate": "2026-12-24T15:00:23.000Z",
-      "metaDescription": "Watching Earth from spacecraft to understand what living planets look like.",
+      "title": "Get the most out of GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=0R96QvzoPfI",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-24T17:00:02.000Z",
+      "metaDescription": "",
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:30.092Z",
-      "id": "z3hq6w"
+      "crawledAt": "2026-12-31T16:13:45.514Z",
+      "id": "bdanrh"
+    },
+    {
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "url": "https://www.youtube.com/shorts/sv32lXG0BRQ",
+      "source": "Two Minute Papers",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-24T16:44:59.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:44.011Z",
+      "id": "md3cud"
     },
     {
       "title": "I Spent 2026 Evaluating 39 Engines for 6 OCR Tasks",
@@ -2116,23 +2656,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.520Z",
+      "crawledAt": "2026-12-31T16:13:25.720Z",
       "id": "vb8ou3"
-    },
-    {
-      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "source": "Ars Technica",
-      "source_domain": "arstechnica.com",
-      "source_category": "news",
-      "source_priority": "medium",
-      "pubDate": "2026-12-24T13:00:41.000Z",
-      "metaDescription": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:30.128Z",
-      "id": "doiep1"
     },
     {
       "title": "The Roadmap to Mastering AI Agents: Our 26 Most-Read Articles of 2026",
@@ -2146,7 +2671,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.337Z",
+      "crawledAt": "2026-12-31T16:13:27.542Z",
       "id": "pscxll"
     },
     {
@@ -2161,23 +2686,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.558Z",
+      "crawledAt": "2026-12-31T16:13:55.749Z",
       "id": "xnac4a"
-    },
-    {
-      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "source": "Ars Technica",
-      "source_domain": "arstechnica.com",
-      "source_category": "news",
-      "source_priority": "medium",
-      "pubDate": "2026-12-24T12:00:10.000Z",
-      "metaDescription": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:30.165Z",
-      "id": "8xmufy"
     },
     {
       "title": "I Trained My MuJoCo Robot Once. Five Seeds Showed Mixed Floors Won by 30%.",
@@ -2191,38 +2701,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.584Z",
+      "crawledAt": "2026-12-31T16:13:25.783Z",
       "id": "kughze"
-    },
-    {
-      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
-      "source": "Wired AI",
-      "source_domain": "wired.com",
-      "source_category": "news",
-      "source_priority": "high",
-      "pubDate": "2026-12-24T11:00:00.000Z",
-      "metaDescription": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.385Z",
-      "id": "6ig0qx"
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Technology Review",
-      "source_domain": "technologyreview.com",
-      "source_category": "news",
-      "source_priority": "high",
-      "pubDate": "2026-12-24T10:00:00.000Z",
-      "metaDescription": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropi",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:32.854Z",
-      "id": "u9nj58"
     },
     {
       "title": "Promptfoo in Action: Catching Prompt Injection Before It Reaches Production",
@@ -2236,7 +2716,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.772Z",
+      "crawledAt": "2026-12-31T16:13:58.020Z",
       "id": "duq6mj"
     },
     {
@@ -2251,8 +2731,68 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.385Z",
+      "crawledAt": "2026-12-31T16:13:27.606Z",
       "id": "wac3jm"
+    },
+    {
+      "title": "Holiday Fireplace with dots",
+      "url": "https://www.youtube.com/watch?v=wEkJ3qe5adM",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-23T20:25:21.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.534Z",
+      "id": "8jpgus"
+    },
+    {
+      "title": "What did you ship in 2026 that you’re most proud of?",
+      "url": "https://www.youtube.com/shorts/HW7Z91FmVYU",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-23T19:01:17.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.563Z",
+      "id": "5aq8a6"
+    },
+    {
+      "title": "Building an AI Teammate with LangSmith Managed Agents",
+      "url": "https://www.youtube.com/watch?v=j4viXafrtXQ",
+      "source": "LangChain",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-23T17:50:53.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.776Z",
+      "id": "4ss6m6"
+    },
+    {
+      "title": "Your App Is Less Secure Than You Think",
+      "url": "https://www.youtube.com/watch?v=83OJBMyteWk",
+      "source": "Dave Ebbelaar",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-23T17:06:41.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:47.854Z",
+      "id": "jazhx3"
     },
     {
       "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
@@ -2266,7 +2806,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.613Z",
+      "crawledAt": "2026-12-31T16:13:55.805Z",
       "id": "w8ta6p"
     },
     {
@@ -2281,7 +2821,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.643Z",
+      "crawledAt": "2026-12-31T16:13:25.835Z",
       "id": "nibew0"
     },
     {
@@ -2296,7 +2836,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.423Z",
+      "crawledAt": "2026-12-31T16:13:27.657Z",
       "id": "yignpu"
     },
     {
@@ -2311,7 +2851,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.650Z",
+      "crawledAt": "2026-12-31T16:13:55.848Z",
       "id": "uy63sl"
     },
     {
@@ -2326,7 +2866,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.707Z",
+      "crawledAt": "2026-12-31T16:13:25.890Z",
       "id": "vgh2hg"
     },
     {
@@ -2341,8 +2881,83 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.470Z",
+      "crawledAt": "2026-12-31T16:13:27.721Z",
       "id": "lzrlhl"
+    },
+    {
+      "title": "Create live music videos with Skydive",
+      "url": "https://www.youtube.com/watch?v=Ja10jidCRf8",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-22T21:00:18.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.587Z",
+      "id": "ki0qde"
+    },
+    {
+      "title": "Native Position Reindexing for Sparse Attention",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "source": "Yannic Kilcher",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-22T20:26:15.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:46.032Z",
+      "id": "mw45cr"
+    },
+    {
+      "title": "Hebbia gets the same answer in 40% fewer steps with GPT-6.3 Astra",
+      "url": "https://www.youtube.com/watch?v=LTjFyjJPhA0",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-22T19:48:07.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.618Z",
+      "id": "gygrj3"
+    },
+    {
+      "title": "What's new in ChatGPT for Financial Services",
+      "url": "https://www.youtube.com/watch?v=3Zat8CbqKqw",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-22T19:47:14.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.644Z",
+      "id": "c93wcd"
+    },
+    {
+      "title": "What happens when writing code gets easy?",
+      "url": "https://www.youtube.com/shorts/XBz1yGo2NH4",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-22T19:00:30.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.670Z",
+      "id": "magvi5"
     },
     {
       "title": "AI for Business Automation: Build and Run a Company With AI Agents",
@@ -2356,23 +2971,38 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.699Z",
+      "crawledAt": "2026-12-31T16:13:55.905Z",
       "id": "7lt203"
     },
     {
-      "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
-      "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
-      "source": "KDnuggets",
-      "source_domain": "kdnuggets.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-12-22T16:53:47.000Z",
-      "metaDescription": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
+      "title": "How to Build Persistent Agents with LangSmith",
+      "url": "https://www.youtube.com/watch?v=NA2RAuZ3rZU",
+      "source": "LangChain",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-22T17:33:47.000Z",
+      "metaDescription": "",
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:58.745Z",
-      "id": "6udgkb"
+      "crawledAt": "2026-12-31T16:13:45.801Z",
+      "id": "uzha6k"
+    },
+    {
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "source": "Two Minute Papers",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-22T17:09:08.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:44.037Z",
+      "id": "40ftxd"
     },
     {
       "title": "What if your data analytics agent can learn in between requests?",
@@ -2386,7 +3016,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:54.028Z",
+      "crawledAt": "2026-12-31T16:13:51.070Z",
       "id": "5hfdzc"
     },
     {
@@ -2401,7 +3031,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.780Z",
+      "crawledAt": "2026-12-31T16:13:25.951Z",
       "id": "g061yl"
     },
     {
@@ -2416,7 +3046,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.517Z",
+      "crawledAt": "2026-12-31T16:13:27.784Z",
       "id": "is4bto"
     },
     {
@@ -2431,7 +3061,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.848Z",
+      "crawledAt": "2026-12-31T16:13:26.016Z",
       "id": "w7x21m"
     },
     {
@@ -2446,8 +3076,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.817Z",
+      "crawledAt": "2026-12-31T16:13:58.067Z",
       "id": "ccwkv0"
+    },
+    {
+      "title": "How Qodo uses GPT-6 to improve AI code review",
+      "url": "https://www.youtube.com/watch?v=Q1ZCj4CJ8-o",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-21T19:00:34.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.698Z",
+      "id": "wynna5"
     },
     {
       "title": "Highlights from Git 2.98",
@@ -2461,8 +3106,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:54.080Z",
+      "crawledAt": "2026-12-31T16:13:51.123Z",
       "id": "7zm0qr"
+    },
+    {
+      "title": "Last One Out | A Skydive Holiday Short",
+      "url": "https://www.youtube.com/watch?v=xEXg5UPsouw",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-21T17:25:22.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.723Z",
+      "id": "b7ux58"
     },
     {
       "title": "These are the Copilot skills GitHub employees use every day",
@@ -2476,8 +3136,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:54.137Z",
+      "crawledAt": "2026-12-31T16:13:51.181Z",
       "id": "9l57yu"
+    },
+    {
+      "title": "INTELLECT-4: We've Been Training Agents Wrong?",
+      "url": "https://www.youtube.com/watch?v=vTmHKIAgWIw",
+      "source": "Prompt Engineering",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-21T14:15:30.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:47.666Z",
+      "id": "bpil5x"
     },
     {
       "title": "Turn the SDLC Into a Loop for Agents That Build and Become Software",
@@ -2491,7 +3166,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.904Z",
+      "crawledAt": "2026-12-31T16:13:26.070Z",
       "id": "byf0fe"
     },
     {
@@ -2506,7 +3181,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.558Z",
+      "crawledAt": "2026-12-31T16:13:27.841Z",
       "id": "qswua8"
     },
     {
@@ -2521,7 +3196,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.872Z",
+      "crawledAt": "2026-12-31T16:13:58.122Z",
       "id": "q89hjr"
     },
     {
@@ -2536,7 +3211,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:33.962Z",
+      "crawledAt": "2026-12-31T16:13:26.127Z",
       "id": "ahigke"
     },
     {
@@ -2551,8 +3226,23 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:49.107Z",
+      "crawledAt": "2026-12-31T16:13:43.567Z",
       "id": "fpka3s"
+    },
+    {
+      "title": "Gemini Neon Made Gemma 7x Faster on Its Own",
+      "url": "https://www.youtube.com/watch?v=N5BlCkiw7HQ",
+      "source": "Prompt Engineering",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-20T14:15:03.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:47.692Z",
+      "id": "i2km0b"
     },
     {
       "title": "Choosing an LLM Serving Stack",
@@ -2566,7 +3256,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.616Z",
+      "crawledAt": "2026-12-31T16:13:27.917Z",
       "id": "ku2kw"
     },
     {
@@ -2581,7 +3271,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:34.015Z",
+      "crawledAt": "2026-12-31T16:13:26.180Z",
       "id": "7ng4o"
     },
     {
@@ -2596,8 +3286,38 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:34.077Z",
+      "crawledAt": "2026-12-31T16:13:26.239Z",
       "id": "pxlgob"
+    },
+    {
+      "title": "What Is An Agent Benchmark?",
+      "url": "https://www.youtube.com/watch?v=uAgMfRIM4Wg",
+      "source": "LangChain",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T18:10:25.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.825Z",
+      "id": "nvrs7q"
+    },
+    {
+      "title": "Gemini Helium: All You Need to Know",
+      "url": "https://www.youtube.com/shorts/uuG2Jw5yYAg",
+      "source": "Prompt Engineering",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-18T17:52:30.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:47.716Z",
+      "id": "645sk3"
     },
     {
       "title": "Adding custom CodeQL queries to Code Scanning",
@@ -2611,23 +3331,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:54.185Z",
+      "crawledAt": "2026-12-31T16:13:51.231Z",
       "id": "warfba"
-    },
-    {
-      "title": "Protecting Your AI Crown Jewels: 3 Defense Principles",
-      "url": "https://towardsdatascience.com/protecting-your-ai-crown-jewels-3-defense-principles/",
-      "source": "Towards Data Science",
-      "source_domain": "towardsdatascience.com",
-      "source_category": "tutorial",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T14:00:00.000Z",
-      "metaDescription": "How attackers copy models via distillation or tamper with data, weights, and knowledge bases, and why visibility, limited trust, and governance help.\nThe post Protecting Your AI Crown Jewels: 3 Defens",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:34.128Z",
-      "id": "9mtim3"
     },
     {
       "title": "What is a Forward Deployed Engineer and Why it Matters?",
@@ -2641,7 +3346,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:55:00.924Z",
+      "crawledAt": "2026-12-31T16:13:58.175Z",
       "id": "okex9v"
     },
     {
@@ -2656,7 +3361,7 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:54.413Z",
+      "crawledAt": "2026-12-31T16:13:51.466Z",
       "id": "vsdwlo"
     },
     {
@@ -2671,23 +3376,8 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:54.247Z",
+      "crawledAt": "2026-12-31T16:13:51.293Z",
       "id": "b0uoij"
-    },
-    {
-      "title": "Evaluation, Observability, and Anomaly Detection",
-      "url": "https://machinelearningmastery.com/evaluation-observability-and-cost-control/",
-      "source": "Machine Learning Mastery",
-      "source_domain": "machinelearningmastery.com",
-      "source_category": "tutorial",
-      "source_priority": "high",
-      "pubDate": "2026-12-17T21:07:05.000Z",
-      "metaDescription": "Overview This post is divided into four parts; they are: • Service Objectives and Measurement Boundaries • Structured Request Traces • Dashboards and Diagnostic Metrics • Anomalies and Alerting Servic",
-      "category": null,
-      "difficulty": null,
-      "confidence": null,
-      "crawledAt": "2026-12-31T05:54:35.667Z",
-      "id": "ar1nk"
     },
     {
       "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
@@ -2701,8 +3391,38 @@
       "category": null,
       "difficulty": null,
       "confidence": null,
-      "crawledAt": "2026-12-31T05:54:50.540Z",
+      "crawledAt": "2026-12-31T16:13:46.258Z",
       "id": "t948a3"
+    },
+    {
+      "title": "A look back at AI in 2026 with Hannah Fry",
+      "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "source": "DeepMind",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T18:00:28.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.224Z",
+      "id": "9rvgt5"
+    },
+    {
+      "title": "Mining Agent Traces with Raven-1",
+      "url": "https://www.youtube.com/watch?v=WROpppUJ_Hc",
+      "source": "LangChain",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-17T17:17:12.000Z",
+      "metaDescription": "",
+      "category": null,
+      "difficulty": null,
+      "confidence": null,
+      "crawledAt": "2026-12-31T16:13:45.849Z",
+      "id": "yerd3i"
     }
   ]
 }
